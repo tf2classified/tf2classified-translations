@@ -750,7 +750,8 @@
 "Attrib_CritVsBurning"				"Deals crits to burning victims"
 "Attrib_RocketJumpDmgReduction"		"%s1% self-inflicted explosive damage"
 "Attrib_Scattergun_HasKnockback"	"Deals knockback to victims and yourself"
-
+"Attrib_CloakConsumeRate_Increased"	"-%s1% cloak consumption rate"
+"Attrib_CloakConsumeRate_Decreased"	"+%s1% cloak consumption rate"
 
 "Attrib_RocketGravity"								"Rockets travel in an arc"
 "Attrib_CreatesEarthquakeFallDamage"				"Create earthquake upon taking fall damage while active"

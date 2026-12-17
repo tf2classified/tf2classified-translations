@@ -76,6 +76,12 @@
 "TF_Volume_Generic"			"Hangerő:"
 
 // ----------------------------------------------------------------
+// Steam Timeline
+// ----------------------------------------------------------------
+
+"TF_Timeline_Ubercharge"		"Bevetetted az ÜberTöltést"
+
+// ----------------------------------------------------------------
 // Teams
 // ----------------------------------------------------------------
 
@@ -257,6 +263,7 @@
 // ----------------------------------------------------------------
 
 "Voice_Menu_ChargeReady"					"SZANITÉC: ÜberTöltés állapota"
+"Voice_Menu_ChargeDeployedSubtitle"			"ÜberTöltés bevetve! Gyerünk, gyerünk, gyerünk!"
 "Voice_Menu_ChargeReadySubtitle"			"ÜberTöltésre készen! (100%)"
 "Voice_Menu_ChargeAlmostReadySubtitle"		"ÜberTöltésre majdnem készen (%s1%)"
 "Voice_Menu_ChargeNotReadySubtitle"			"Az ÜberTöltés nincs kész! (%s1%)"
@@ -743,7 +750,8 @@
 "Attrib_CritVsBurning"				"Kritet okoz az égő célpontoknak"
 "Attrib_RocketJumpDmgReduction"		"%s1% saját robbanási sebzés"
 "Attrib_Scattergun_HasKnockback"	"Visszalöki a célpontot és a lövészt"
-
+"Attrib_CloakConsumeRate_Increased"	"-%s1% álca fogyasztás"
+"Attrib_CloakConsumeRate_Decreased"	"+%s1% álca fogyasztás"
 
 "Attrib_RocketGravity"								"A rakéták ívesen közlekednek"
 "Attrib_CreatesEarthquakeFallDamage"				"Földrengés okozása zuhanási sebzés szenvedésekor, míg aktív"
@@ -1533,6 +1541,7 @@ Az ellenőrzőpontok csapatbirtoklása minden kör elején véletlenszerűen les
 // ViewModel
 "TF_ViewModelFOV"					"Nézetmodell látómezeje"
 "TF_FlipViewModels"					"Nézetmodellek megfordítása"
+"TF_FlipViewModels_Tip"				"Ha be van kapcsolva, tükrözi a nézetmodellt; ehhez a menüben kell lenned vagy nézőnek kell lenned."
 "TF_InvisibleArms"					"Láthatatlan nézetmodell-karok"
 "TF_ViewModelOpacity"				"Nézetmodell áttetszősége"
 "TF2C_Option_ViewmodelOffset"		"Nézetmodell eltolások bekapcsolása"
@@ -1653,7 +1662,7 @@ Az ellenőrzőpontok csapatbirtoklása minden kör elején véletlenszerűen les
 "TF2C_ACHIEVEMENT_CYCLOPS_COMBO_NAME"					"Kilapító kombó"
 "TF2C_ACHIEVEMENT_CYCLOPS_COMBO_DESC"					"Ölj meg legalább 3 ellenfelet egyetlen Küklöpsz kombó robbantással."
 "TF2C_ACHIEVEMENT_SANDVICH_MINES_NAME"					"Lefegyverzés"
-"TF2C_ACHIEVEMENT_SANDVICH_MINES_DESC"					"Gépágyúsként aktiválj egy 5 másodperce telepített Aknát, anélkül, hogy közel mennél hozzá."
+"TF2C_ACHIEVEMENT_SANDVICH_MINES_DESC"					"Gépágyúsként aktiválj egy legalább 5 másodperce telepített Aknát, anélkül, hogy átsétálnál a lézersugarán."
 "TF2C_ACHIEVEMENT_TAUNT_KILL_MIRV_NAME"					"1, 1, 1, ööö..."
 "TF2C_ACHIEVEMENT_TAUNT_KILL_MIRV_DESC"					"Ölj meg egy ellenfelet egy rosszul beütött élesítőkóddal."
 "TF2C_ACHIEVEMENT_AA_GUN_CHALLENGE_NAME"				"Az önkontroll elve"

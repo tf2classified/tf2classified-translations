@@ -2,16 +2,22 @@
 
 set -e
 
-SourceDir="$(realpath "${1:?Usage: $0 <SourceDir>}")"
+fValidateOnly=false
+
+if [[ "${1:-}" == "--validate-only" ]]; then
+	fValidateOnly=true
+	shift
+fi
+
+SourceDir="$(realpath "${1:?Usage: $0 [--validate-only] <SourceDir>}")"
 OutputDir="converted_$(basename "$SourceDir")"
 nErrors=0
 
-mkdir -p "$OutputDir"
+if [[ "$fValidateOnly" == false ]]; then
+	mkdir -p "$OutputDir"
+fi
 
 while IFS= read -r -d '' File; do
-	Out="$OutputDir/${File#"$SourceDir"/}"
-	mkdir -p "$(dirname "$Out")"
-
 	if [[ "$File" != *.txt ]]; then
 		echo "::error file=$File::Unexpected file $File"
 		(( nErrors+=1 ))
@@ -24,7 +30,11 @@ while IFS= read -r -d '' File; do
 		continue
 	fi
 
-	iconv -f UTF-8 -t UTF-16LE "$File" -o "$Out"
+	if [[ "$fValidateOnly" == false ]]; then
+		Out="$OutputDir/${File#"$SourceDir"/}"
+		mkdir -p "$(dirname "$Out")"
+		iconv -f UTF-8 -t UTF-16LE "$File" -o "$Out"
+	fi
 done < <( find "$SourceDir" -type f -print0 )
 
 exit "$nErrors"
