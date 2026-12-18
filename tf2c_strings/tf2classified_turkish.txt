@@ -76,6 +76,12 @@
 "TF_Volume_Generic"			"Ses seviyesi:"
 
 // ----------------------------------------------------------------
+// Steam Timeline
+// ----------------------------------------------------------------
+
+"TF_Timeline_Ubercharge"		"ÜberŞarjladın"
+
+// ----------------------------------------------------------------
 // Teams
 // ----------------------------------------------------------------
 
@@ -257,6 +263,7 @@
 // ----------------------------------------------------------------
 
 "Voice_Menu_ChargeReady"				    "(MEDIC) ÜberŞarj Durumu"
+"Voice_Menu_ChargeDeployedSubtitle"			"ÜberŞarjladım! Hadi! Hadi! Hadi!"
 "Voice_Menu_ChargeReadySubtitle"		    "ÜberŞarj Hazır! (%100)"
 "Voice_Menu_ChargeAlmostReadySubtitle"	    "ÜberŞarj Neredeyse Hazır (%%s1)"
 "Voice_Menu_ChargeNotReadySubtitle"		    "ÜberŞarj Hazır Değil! (%%s1)"
@@ -337,7 +344,7 @@
 "Tip_4_9"		"Demoman iken, Dinamit Paketi'ni düşmanların yoğun olduğu Kontrol Noktalarına fırlatarak onları ortadan kaldırabilirsin."
 "Tip_4_10"		"Demoman iken, Dinamit Paketi düşman Engineer'lar tarafından devre dışı bırakılabilir. Taretlere fırlatırken düşünceli ol."
 "Tip_4_11"		"Demoman iken, Koruyucu Botlar patlama zıplamalarından aldığın hasarı oldukça azaltır. Özellikle pozisyon almak ve hızlı hareket etmek önemli olduğunda onları kullan."
-"Tip_4_12"		"Demoman iken, Mayın Döşeyici düşmanlar çok yaklaşınca otomatik olarak patlayan mayınlar fırlatır. Bunu otomatikleştirilmiş bir savunma için kullan!"
+"Tip_4_12"		"Demoman iken, Mayın Döşeyici düşmanlar lazeri geçince otomatik olarak patlayan lazerli mayınlar fırlatır. Bunu otomatikleştirilmiş bir savunma için kullan!"
 // Double Down
 "Tip_4_13"		"Demoman iken, Kiklops'un EMP bombaları senin verdiğin sinyal ile patlar. Bunu patlama zıplayışlarını zamanlamak ya da ölümcül bir tuzak kurmak için kullan!"
 "Tip_4_14"		"Demoman iken, Kiklops yerleştirdiğin patlayıcıları anında patlatır. Bunu ölümcül bir kombo leşi için kullan!"
@@ -399,7 +406,7 @@
 "Tip_7_3"		"Pyro iken, Alev Silahı düşmanlara ne kadar yakınsan o kadar fazla hasar verir."
 "Tip_7_4"		"Pyro iken, Alev Silahı çok fazla cephane harcar. Cephane yenilemek için cephane kutuları ve düşen silahları topla."
 "Tip_7_5"		"Pyro iken, düşmanları Alev Silahı'nın kısa menzilinde yakalamk için pusu kur. Köşe başlarını ve yüksek bölgeleri kendine avantaj yaratmak için kullan."
-"Tip_7_6"		"Pyro iken, Alev Silahı'nın basınçlı hava patlaması çok kullanışlı bir özelliktir. %attack2% tuşuna basarak düşmanları (ÜberŞarjlılar dahil) uzağa, veya çevresel bir ölüme püskürt!"
+"Tip_7_6"		"Pyro iken, Alev Silahı'nın basınçlı hava patlaması çok kullanışlı bir özelliktir. Düşmanları, ÜberŞarjlı olsalar bile, %attack2% tuşuyla uzağa veya çevresel bir ölüme püskürtebilirsin."
 "Tip_7_7"		"Pyro iken, Alev Silahı ile yanan takım arkadaşlarını %attack2% tuşuyla söndürebilirsin."
 "Tip_7_8"		"Pyro iken, eğer düşmanlar Alev Silahı'nın kısa menzilinin ötesine geri çekilirse Av Tüfeği'ni kullan."
 "Tip_7_9"		"Pyro iken, Yangın Baltası yakın mesafede geriye çekilen düşmanlarla ilgilenmekte çok kullanışlıdır."
@@ -409,7 +416,7 @@
 // Fight or Flight
 "Tip_7_12"		"Pyro iken, İkiz Namlu hedefinle senin arandaki açıklığı kapatmak için kullanılabilir. Kendini yukarıya veya düşmanlara doğru itmek için kullan!"
 "Tip_7_13"		"Pyro iken, İkiz Namlu, Av Tüfeği kadar güvenilir hasar vermez. Eğer bir karşılaşmada yeniliyorsan, kendini kaçışta geriye itmek için kullan!"
-"Tip_7_14"		"Pyro iken, Biçerdöver bir yakın dövüş kritik vuruşunu biriktirebilir, ayrıca düşmanları yakarak da iyileşmene olanak sağlar."
+"Tip_7_14"		"Pyro iken, düşmanları yakarak Biçerdöver'in kritik vuruşunu doldurursun. Kritik vuruşla düşmanların sağlığını emebilirsin."
 "Tip_7_15"		"Pyro iken, Biçerdöver'i kuşanmışken öldüğün zaman ateşe verdiğin herhangi bir düşman söndürülür."
 
 // Spy
@@ -743,7 +750,8 @@
 "Attrib_CritVsBurning"				"Yanan oyunculara kritik hasar verir"
 "Attrib_RocketJumpDmgReduction"		"Patlayıcı zıplamalarında %s1% hasarı aldırır"
 "Attrib_Scattergun_HasKnockback"	"Hedefi ve vuranı geri teptirir"
-
+"Attrib_CloakConsumeRate_Increased"	"-%s1% pelerin tüketim oranı"
+"Attrib_CloakConsumeRate_Decreased"	"+%s1% pelerin tüketim oranı"
 
 "Attrib_RocketGravity"								"Roketler yay çizerek ilerler"
 "Attrib_CreatesEarthquakeFallDamage"				"Aktif iken yere düşünce hasar alındığı zaman bir deprem yaratır"
@@ -1207,7 +1215,7 @@ Kontrol noktalarının takım sahipliği her raundun başında rastgellenir."
 
 "TF_ScoreBoard_CapturesLabel"		"Ele Geçirme.:"
 "TF_ScoreBoard_DefensesLabel"		"Savunmalar:"
-"TF_ScoreBoard_DominationsLabel"	"Hükmetmeler:"
+"TF_ScoreBoard_DominationsLabel"	"Hükmetmel.:"
 "TF_ScoreBoard_RevengesLabel"		"İntikamlar:"
 "TF_ScoreBoard_BonusLabel"			"Bonus:"
 
@@ -1531,6 +1539,7 @@ Kontrol noktalarının takım sahipliği her raundun başında rastgellenir."
 // ViewModel
 "TF_ViewModelFOV"				    "Görünüm modelinin görüş açısı"
 "TF_FlipViewModels"				    "Görünüm modelini diğer kola taşı"
+"TF_FlipViewModels_Tip"				"Eğer seçiliyse, birinci şahıs bakışındaki silah ekranın sağı yerine solunda yer alacak; Uygulamak için oyuncunun sunucudan bağlantıyı kesmesi veya izleyici olması gerekir"
 "TF_InvisibleArms"				    "Görünüm modeli kollarını görünmez yap"
 "TF_ViewModelOpacity"			    "Görünüm modeli opaklığı"
 "TF2C_Option_ViewmodelOffset"		"Görünüm modeli ofsetlerini etkinleştir"
@@ -1651,7 +1660,7 @@ Kontrol noktalarının takım sahipliği her raundun başında rastgellenir."
 "TF2C_ACHIEVEMENT_CYCLOPS_COMBO_NAME"					"Kombo Sıçraması"
 "TF2C_ACHIEVEMENT_CYCLOPS_COMBO_DESC"					"Bir Kiklops kombo patlaması ile en az 3 kişiyi öldür."
 "TF2C_ACHIEVEMENT_SANDVICH_MINES_NAME"					"Silahsızlandırma"
-"TF2C_ACHIEVEMENT_SANDVICH_MINES_DESC"					"Heavy iken, en az 5 saniye önce yerleştirilmiş bir düşmana ait mayını onun yanından geçmeyerek güvenli bir şekilde tetikle."
+"TF2C_ACHIEVEMENT_SANDVICH_MINES_DESC"					"Heavy iken, en az 5 saniye önce yerleştirilmiş bir düşmana ait mayını lazeri geçmeyerek güvenli bir şekilde tetikle."
 "TF2C_ACHIEVEMENT_TAUNT_KILL_MIRV_NAME"					"1, 1, 1, Eee..."
 "TF2C_ACHIEVEMENT_TAUNT_KILL_MIRV_DESC"					"Bir düşmanı aksi giden bir patlayıcı yapılandırması ile öldür."
 "TF2C_ACHIEVEMENT_AA_GUN_CHALLENGE_NAME"				"Çevreleme Politikası"
