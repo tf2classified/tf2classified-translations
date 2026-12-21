@@ -1,4 +1,4 @@
-name: Convert to UTF-16LE ( Game )
+name: Validate encoding ( Game )
 
 on:
   push:
@@ -12,17 +12,11 @@ on:
 
 jobs:
   convert:
-    name: Convert to UTF-16LE ( Game )
+    name: Validate encoding ( Game )
     runs-on: ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4
 
-      - name: Convert UTF-8 to UTF-16LE
-        run: ./_util/convert_locales.sh tf2c_strings
-
-      - name: Upload artifact
-        uses: actions/upload-artifact@v4
-        with:
-          name: tf2c_strings_utf16le
-          path: converted_tf2c_strings/
+      - name: Validate encoding
+        run: ./_util/convert_locales.sh --validate-only tf2c_strings

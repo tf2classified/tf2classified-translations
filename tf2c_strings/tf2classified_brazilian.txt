@@ -744,6 +744,8 @@
 "Attrib_CritVsBurning"				"Causa críticos contra inimigos em chamas"
 "Attrib_RocketJumpDmgReduction"		"%s1% de dano explosivo sofrido por saltos com foguete"
 "Attrib_Scattergun_HasKnockback"	"Alvo e atirador são arremessados para trás"
+"Attrib_CloakConsumeRate_Increased"	"-%s1% de taxa de drenagem da camuflagem"
+"Attrib_CloakConsumeRate_Decreased"	"+%s1% de taxa de drenagem da camuflagem"
 
 "Attrib_RocketGravity"								"Projéteis viajam em arco"
 "Attrib_CreatesEarthquakeFallDamage"				"Cria um terremoto ao sofrer dano de queda enquanto estiver ativo"
