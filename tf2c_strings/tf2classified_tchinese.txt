@@ -750,6 +750,8 @@
 "Attrib_CritVsBurning"				"對著火玩家造成爆擊傷害"
 "Attrib_RocketJumpDmgReduction"		"火箭跳爆破傷害 %s1%"
 "Attrib_Scattergun_HasKnockback"	"可震飛射擊目標，射擊者有後座力"
+"Attrib_CloakConsumeRate_Increased"	"-%s1% 隱形消耗率"
+"Attrib_CloakConsumeRate_Decreased"	"+%s1% 隱形消耗率"
 
 
 "Attrib_RocketGravity"								"火箭以弧線下落"
@@ -876,6 +878,7 @@
 "Attrib_ReloadTimeDecreasedWhileRJ"					"火箭跳躍時裝填速度提高 %s1%"
 "Attrib_DmgCritFalloff"								"爆擊傷害會隨距離衰減"
 "Attrib_BurnTimeSelf"								"所有武器的餘火持續時間 %s1%"
+"Attrib_BurnDmgSelf"								"所有武器的餘火傷害 %s1%"
 "Attrib_HuntingRevolver_Explain_1"					"無論是否使用瞄準鏡，都可以爆頭"
 "Attrib_HuntingRevolver_Explain_2"					"未瞄準時，爆頭會造成小爆擊"
 "Attrib_Minelayer_Explain_1"						"絆雷可以引發連鎖爆炸"
@@ -1495,6 +1498,8 @@
 "TF_SniperBell_Tip"					"狙擊槍充電完畢時播放音效。"
 "TF_ZoomSensitivityRatio"			"狙擊手：瞄準鏡靈敏度比例"
 "TF_ZoomSensitivityRatio_Tip"		"調整使用瞄準鏡時的滑鼠靈敏度。"
+"TF_ZoomHoldSniper"					"狙擊手：按住以開啟瞄準鏡"
+"TF_ZoomHoldSniper_Tip"				"若勾選，狙擊槍只會在按住開鏡鍵時開啟瞄準鏡。"
 "TF_SpywalkInverted"				"間諜：預設使用偽裝步行"
 "TF_SpywalkInverted_Tip"			"若勾選，預設以偽裝步行速度移動，使用偽裝步行按鍵時則為正常速度。"
 "TF_ViewModelCloakTint"				"間諜：隱形時檢視模型顏色"

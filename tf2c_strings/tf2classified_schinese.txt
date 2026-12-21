@@ -750,6 +750,8 @@
 "Attrib_CritVsBurning"				"对着火的敌人 100% 爆击"
 "Attrib_RocketJumpDmgReduction"		"火箭跳跃时受到的爆炸伤害 %s1%"
 "Attrib_Scattergun_HasKnockback"	"能够击退目标，射击者自身也会被震退"
+"Attrib_CloakConsumeRate_Increased"	"-%s1% 隐身持续时间"
+"Attrib_CloakConsumeRate_Decreased"	"+%s1% 隐身持续时间"
 
 
 "Attrib_RocketGravity"								"火箭呈弧形弹道"
@@ -876,6 +878,7 @@
 "Attrib_ReloadTimeDecreasedWhileRJ"					"火箭跳时装填速度提高 %s1%"
 "Attrib_DmgCritFalloff"								"爆击伤害受距离影响"
 "Attrib_BurnTimeSelf"								"所有武器的后续燃烧时间 %s1% "
+"Attrib_BurnDmgSelf"								"所有武器的后续燃烧伤害 %s1%"
 "Attrib_HuntingRevolver_Explain_1"					"爆头不受瞄准影响"
 "Attrib_HuntingRevolver_Explain_2"					"未瞄准时爆头造成迷你爆击伤害"
 "Attrib_Minelayer_Explain_1"						"绊雷可以造成连锁爆炸"
@@ -1495,6 +1498,8 @@
 "TF_SniperBell_Tip"					"当狙击步枪完全充能时会播放提示音效。"
 "TF_ZoomSensitivityRatio"			"狙击手：狙击枪瞄准镜缩放灵敏度"
 "TF_ZoomSensitivityRatio_Tip"		"调整瞄准镜缩放灵敏度。"
+"TF_ZoomHoldSniper"					"狙击手：按住保持开镜"
+"TF_ZoomHoldSniper_Tip"				"若选中此选项，狙击步枪只有在按住开镜键时才会开镜。"
 "TF_SpywalkInverted"				"间谍：默认情况下伪装时使用伪装奔跑"
 "TF_SpywalkInverted_Tip"			"若选中此选项，默认情况下伪装时将会以自身速度移动，而在按住伪装奔跑绑定键时才会切换为伪装兵种速度。"
 "TF_ViewModelCloakTint"				"间谍：模型视图隐身着色"
