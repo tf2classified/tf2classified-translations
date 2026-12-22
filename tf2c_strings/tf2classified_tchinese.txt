@@ -69,7 +69,7 @@
 // VIP voting
 "Vote_ChangeCivilian"				"更換 VIP"
 "TF_vote_change_civilian"			"選擇玩家 %s1 成為 VIP？"
-"TF_vote_change_civilian_caller"	"玩家 %s1 想成為 VIP."
+"TF_vote_change_civilian_caller"	"玩家 %s1 想成為 VIP。"
 "TF_vote_passed_change_civilian"	"VIP 將會是：%s1..."
 
 // Player list dialog
@@ -79,7 +79,7 @@
 // Steam Timeline
 // ----------------------------------------------------------------
 
-"TF_Timeline_Ubercharge"		"你部署了 Ubercharge"
+"TF_Timeline_Ubercharge"		"你部署了 UberCharge"
 
 // ----------------------------------------------------------------
 // Teams
@@ -134,7 +134,7 @@
 // Medic
 "ClassTips_5_Count"			"3"
 "ClassTips_5_1"				"治療你的隊友即可補充 UberCharge！"
-"ClassTips_5_2"				"使用 UberCharge 來你您和你的治療目標無敵！"
+"ClassTips_5_2"				"使用 UberCharge 來使你和你的治療目標無敵！"
 "ClassTips_5_3"				"你的生命值能夠被動恢復！"
 
 // Heavy
@@ -159,7 +159,7 @@
 "ClassTips_9_1"				"建造步哨來防守基地！將它們升級到等級三！"
 "ClassTips_9_2"				"你的補給器能夠給予隊友免費治療和彈藥！"
 "ClassTips_9_3"				"建造傳送裝置幫助隊友抵達前線！"
-"ClassTips_9_4"				"從掉落的武器收集金屬建造進築物！"
+"ClassTips_9_4"				"從掉落的武器收集金屬建造建築物！"
 
 // Civilian
 "TF_Civilian" 				"平民"
@@ -245,7 +245,7 @@
 
 "DeathMsg_VIP"					"VIP"
 "DeathMsg_ComboKill"			"爆炸連殺！"
-"DeathMsg_AirshotKill"			"接殺了！"
+"DeathMsg_AirshotKill"			"凌空擊殺！"
 
 // Custom suicides
 "DeathMsg_Suicide_Boioing"		"昇天了！"
@@ -319,7 +319,7 @@
 "Tip_3_5"		"身為火箭兵，你的火箭發射器有很強大的衝擊力。使用這點將敵人震退或推到空中擊殺。"
 // Stock
 "Tip_3_6"		"身為火箭兵，要記得隨時讓火箭發射器中有彈藥。 按 %reload% 可以手動裝填彈藥。"
-"Tip_3_7"		"身為火箭兵，請使用散彈槍以保留火箭彈藥，以即避免裝填火箭時的攻擊空檔。"
+"Tip_3_7"		"身為火箭兵，請使用散彈槍以保留火箭彈藥，以及避免裝填火箭時的攻擊空檔。"
 "Tip_3_8"		"身為火箭兵，你可以使用鐵鍬在近距離持續造成傷害，從而避免濺射傷害。"
 // Death & Taxes
 "Tip_3_9"		"身為火箭兵，鐵砲護靴能夠大量減少火箭跳所造成的自我傷害。請在需要機動力和快速到位的時候裝備它吧。"
@@ -342,13 +342,13 @@
 "Tip_4_8"		"身為爆破兵，無論你手中的瓶子有沒有碎掉，造成的傷害值都是一樣的。"
 // Death & Taxes
 "Tip_4_9"		"身為爆破兵，把捆綁炸藥丟到控制點，清理敵人！"
-"Tip_4_10"		"身為爆破兵，你的捆綁炸藥會被敵方工程師拆掉。投入步哨槍巢之前注意敵方工程師！"
+"Tip_4_10"		"身為爆破兵，你的捆綁炸藥會被敵方工程師拆掉。投入步哨防禦槍巢之前注意敵方工程師！"
 "Tip_4_11"		"身為爆破兵，鐵砲護靴能減少爆炸跳自傷，想快速到位就裝上它！"
 "Tip_4_12"		"身為爆破兵，埋雷者能放感應地雷，敵人靠近就會引爆。用它來搭建自動化防禦！"
 // Double Down
-"Tip_4_13"		"身為爆破兵，獨眼大炮的榴彈需手動引爆，在爆炸之前把握時機進行榴彈跳躍或者用來設置陷阱。"
-"Tip_4_14"		"身為爆破兵，獨眼大炮可瞬間引爆自己發射的爆炸物和捆綁炸藥，大膽進攻！用爆炸連殺敵人更有效率！"
-"Tip_4_15"		"身為爆破兵，獨眼大炮也能清掉敵人的粘彈、捆綁炸藥和地雷，方便清場。"
+"Tip_4_13"		"身為爆破兵，獨眼大砲的榴彈需手動引爆，在爆炸之前把握時機進行榴彈跳躍或者用來設置陷阱。"
+"Tip_4_14"		"身為爆破兵，獨眼大砲可瞬間引爆自己發射的爆炸物和捆綁炸藥，大膽進攻！用爆炸連殺敵人更有效率！"
+"Tip_4_15"		"身為爆破兵，獨眼大砲也能清掉敵人的黏彈、捆綁炸藥和地雷，方便清場。"
 
 // Medic
 "Tip_5_Count"	"16"
@@ -370,8 +370,8 @@
 "Tip_5_13"		"身為醫護兵，休克治療儀的能量條越滿，傷害越高。每擊中敵人，能量條就會消耗掉。"
 "Tip_5_14"		"身為醫護兵，休克治療儀在能量條滿時可以完全治療一名隊友，但會降低你的主要治療速度。"
 // Double Down
-"Tip_5_15"		"身為醫護兵，活力發射器在治療大群隊友時非常有效。直擊目標可增加治療量並獲得 UberCharge 獎勵。"
-"Tip_5_16"		"身為醫護兵，活力發射器的 UberCharge 激活後會部署臨時護盾，任何進入範圍內的隊友將免疫所有傷害。"
+"Tip_5_15"		"身為醫護兵，再生癒合砲在治療大群隊友時非常有效。直擊目標可增加治療量並獲得 UberCharge 獎勵。"
+"Tip_5_16"		"身為醫護兵，再生癒合砲的 UberCharge 啟動後會部署臨時護盾，任何進入範圍內的隊友將免疫所有傷害。"
 
 // Heavy
 "Tip_6_Count"	"17"
@@ -381,11 +381,11 @@
 "Tip_6_3"		"身為重裝兵，你的移動速度遠慢於其他兵種。面對高機動性的敵人時要格外小心！"
 "Tip_6_4"		"身為重裝兵，你是醫護兵的絕佳夥伴。 站在能清楚看到醫護兵的位置，讓醫療槍的目標保持在你身上。"
 "Tip_6_5"		"身為重裝兵，你是間諜的首要目標。利用你的格林機槍讓他們無法逃跑，並且時刻留意自己的身後。"
-"Tip_6_6"		"身為重裝兵，按住 %attack2% 能讓格林機槍保持旋轉，隨時可攻擊接近而來的敵人。"
+"Tip_6_6"		"身為重裝兵，按住 %attack2% 能讓格林機槍保持旋轉，或者讓制空火砲保持部署狀態，隨時可攻擊接近而來的敵人。"
 // Stock
 "Tip_6_7"		"身為重裝兵，你的格林機槍會消耗大量彈藥。請撿起掉落的武器來補充。"
 "Tip_6_8"		"身為重裝兵，跳起來在空中旋轉格林機槍時不會失去動量。可利用這點在轉角處奇襲敵人！"
-"Tip_6_9"		"身為重裝兵，彈槍可以造成高爆發傷害，與格林機槍相比，散彈槍可以讓你在攻擊時移動得更快。"
+"Tip_6_9"		"身為重裝兵，散彈槍可以造成高爆發傷害，與格林機槍相比，散彈槍可以讓你在攻擊時移動得更快。"
 "Tip_6_10"		"身為重裝兵，你的高生命值能讓你在大多數近戰中解決向你靠近的敵人。不要害怕使用你的拳頭！"
 // Death & Taxes
 "Tip_6_11"		"身為重裝兵，你的三明治是救命仙丹。請先找到安全地點再吃三明治，否則可能會被敵人粗暴打斷。"
@@ -404,7 +404,7 @@
 "Tip_7_2"		"身為火焰兵，你通常可以讓敵人著火然後撤退，讓他們被餘火燒死。"
 // Stock
 "Tip_7_3"		"身為火焰兵，你離敵人越近，火焰噴射器就能造成越多傷害。"
-"Tip_7_4"		"身為火焰兵，的火焰噴射器需要大量彈藥。請撿起掉落的武器來補充。"
+"Tip_7_4"		"身為火焰兵，你的火焰噴射器需要大量彈藥。請撿起掉落的武器來補充。"
 "Tip_7_5"		"身為火焰兵，埋伏突擊敵人來確保你在近距進入戰鬥，讓你的火焰噴射器能造成最大傷害。請利用角落和洞穴達成這點。"
 "Tip_7_6"		"身為火焰兵，火焰噴射器的壓縮空氣是一個相當好用的工具，按 %attack2% 來把敵人（包括進入無敵狀態的敵人）推走，或是推到危險的地方！"
 "Tip_7_7"		"身為火焰兵，火焰噴射器的壓縮空氣（按 %attack2%）可以吹滅隊友身上的火焰。"
@@ -415,7 +415,7 @@
 "Tip_7_11"		"身為火焰兵，你的信號槍有非常短暫的時機可以爆擊擊中敵方火焰兵。"
 // Fight or Flight
 "Tip_7_12"		"身為火焰兵，超級霰彈槍可用來拉近與目標的距離。利用後坐力向上或將自己推向敵人！"
-"Tip_7_13"		"身為火焰兵，超級霰彈槍傷害不如霰彈槍穩定。遇到劣勢時，可利用後坐力快速撤退。"
+"Tip_7_13"		"身為火焰兵，超級霰彈槍傷害不如散彈槍穩定。遇到劣勢時，可利用後坐力快速撤退。"
 "Tip_7_14"		"身為火焰兵，使用收割者可累積爆擊能量，並從點燃的敵人身上獲得治療。"
 "Tip_7_15"		"身為火焰兵，裝備收割者時死亡會撲滅你點燃的敵人。"
 
@@ -435,18 +435,18 @@
 "Tip_8_10"		"身為間諜，你的電子破壞器能在步哨防禦槍被摧毀之前，就先癱瘓它們的功能。 攻擊工程師前請先於步哨防禦槍上放置破壞器。"
 "Tip_8_11"		"身為間諜，使用刀子背刺敵人，迅速殺掉他們。"
 // Death & Taxes
-"Tip_8_12"		"身為間諜，麻醉槍能減速目標並降低他們遠程武器的傷害，利用這點為逃跑創造機會！"
+"Tip_8_12"		"身為間諜，麻醉槍能減速目標並降低他們的移動速度與武器開火速度，利用這點為逃跑創造機會！"
 "Tip_8_13"		"身為間諜，麻醉槍的飛鏢會讓目標受到的近戰傷害變成爆擊。可讓隊友群攻，或自行解決敵人。"
 // Fight or Flight
 "Tip_8_14"		"身為間諜，逃脫者可讓你快速進出敵方基地。用它快速逃跑或潛入敵陣。"
-"Tip_8_15"		"身為間諜，裝備逃脫者時受到傷害會消耗隱身能量。使用時請離交火區域。"
+"Tip_8_15"		"身為間諜，裝備逃脫者時受到傷害會消耗隱身能量。使用時請遠離交火區域。"
 
 // Engineer
 "Tip_9_Count"	"20"
 // Generic
 "Tip_9_1"		"身為工程師，你需要金屬才能建造、修理並升級你的建築。蒐集死亡玩家掉落的武器來補充資源。"
 "Tip_9_2"		"身為工程師，除了維修建築外，還能做很多工作。你可以使用散彈槍和手槍協助隊友戰鬥以及防守自己的建築物。"
-"Tip_9_3"		"身為工程師，請留意敵方間諜是否在本方建築中放置了電子工兵。用你的扳手移除工兵。"
+"Tip_9_3"		"身為工程師，請留意敵方間諜是否在本方建築中放置了電子破壞器。用你的扳手移除工兵。"
 "Tip_9_4"		"身為工程師，記得升級你的建築物。升級後的建築可以更高效地輔助你和你的隊伍！"
 "Tip_9_5"		"身為工程師，你可以在按 %attack% 建造建築前，按下 %attack2% 鍵旋轉藍圖並決定建築物的建造方向。請利用這點，讓傳送裝置的方向不要面對牆壁！"
 // Stock
@@ -581,7 +581,7 @@
 "TF_Weapon_Medigun_Desc"	"你們的血型都一樣，對吧？...大概吧？"
 // Invis Watch
 "TF_Weapon_InvisWatch"		"隱形手錶"
-"TF_Weapon_InvisWatch_Desc"	"如此時尚的玩意兒，可惜他們永遠看不到"
+"TF_Weapon_InvisWatch_Desc"	"如此時尚的玩意兒，可惜他們永遠看不到。"
 // Sapper
 "TF_Weapon_Sapper"		"電子破壞器"
 "TF_Weapon_Sapper_Desc"	"誰把這破玩意丟在那裡的？"
@@ -660,7 +660,7 @@
 "TF_Weapon_TwinBarrel_Desc"	"（私自改裝？保固作廢。）"
 // Anti-Aircraft Cannon
 "TF_Weapon_AntiAircraftCannon"		"制空火砲"
-"TF_Weapon_AntiAircraftCannon_Desc"	"重裝兵應該撿起你哪一部分要寄回家給你老媽呢？"
+"TF_Weapon_AntiAircraftCannon_Desc"	"重裝兵應該撿起你哪一部分寄回家給你老媽呢？"
 // PDA: Jump Pad
 "TF_Weapon_PDAJumpPad"		"建造工具：彈射板"
 "TF_Weapon_PDAJumpPad_Desc"	"相信我，夥計！這玩意會把你嚇一跳的。"
@@ -676,7 +676,7 @@
 // ----------------------------------------------------------------
 
 // Rejuvenator
-"TF_Weapon_Rejuvenator"			"活力發射器"
+"TF_Weapon_Rejuvenator"			"再生癒合砲"
 "TF_Weapon_Rejuvenator_Desc"	"請盡量避免讓它進到你的嘴裡或眼睛裡。"
 // Admiralty Anchor
 "TF_Weapon_AdmiraltyAnchor"			"海軍錨"
@@ -685,7 +685,7 @@
 "TF_Weapon_DerbyCane"		"德比手杖"
 "TF_Weapon_DerbyCane_Desc"	"有沒有幹勁了，小子？最好是有。"
 // Cyclops
-"TF_Weapon_Cyclops"			"獨眼大炮"
+"TF_Weapon_Cyclops"			"獨眼大砲"
 "TF_Weapon_Cyclops_Desc"	"盲人國裡，獨眼就是王。"
 
 // ----------------------------------------------------------------
@@ -716,7 +716,7 @@
 // ----------------------------------------------------------------
 
 "TF_Meter_Airtime"	"滯空時間"
-"TF_Meter_Brick"	"磚頭"
+"TF_Meter_Brick"	"磚塊"
 "TF_Meter_Cloak"	"隱形"
 "TF_Meter_Crits"	"爆擊"
 "TF_Meter_Dynamite"	"炸藥"
@@ -773,25 +773,25 @@
 "Attrib_LoseStoredCritsOnMiss"						"未命中時：失去 %s1 個積累的爆擊"
 "Attrib_MeleeTakenBecomesCritWearer"				"穿戴時：受到的近戰傷害造成爆擊"
 "Attrib_MoveSpeed_Bonus_Cloaked"					"隱形時移動速度 +%s1%"
-"Attrib_LoseCloakOnDamage"							"隱形時受傷會失去 -%s1% 能量"
-"Attrib_TranqOnHit"									"擊中時：使目標色盲、移動速度降低，並在 %s1 秒內減少遠程武器傷害\n近戰攻擊被麻醉的敵人時，必定造成爆擊"
+"Attrib_LoseCloakOnDamage"							"隱形時受傷會失去 %s1% 能量"
+"Attrib_TranqOnHit"									"擊中時：在 %s1 秒內降低目標的移動速度與武器開火速度\n近戰攻擊被麻醉的敵人時，必定造成爆擊"
 "Attrib_CloakRegenDisabled"							"不會被動恢復隱形能量"
 "Attrib_FishwhackerSweep"							"對附近的敵人產生擊退"
 "Attrib_SelfKnockbackAffectedByDamageBoostModifier"	"擊退作用受武器加成傷害影響"
 "Attrib_ApplySelfKnockbackSwing"					"揮舞時給自己一個反向擊退"
 "Attrib_AirblastSelfKnockback"						"壓縮氣爆對使用者造成擊退"
-"Attrib_ProximityMine"								"敵人觸發絆雷的激光絆線時引爆"
+"Attrib_ProximityMine"								"敵人觸發絆雷的雷射絆線時引爆"
 "Attrib_AltFire_FizzleMines"						"次要攻擊：清除所有的絆雷"
-"Attrib_NoStickyChargeTime"							"無粘彈蓄力時間"
+"Attrib_NoStickyChargeTime"							"無黏彈蓄力時間"
 "Attrib_BlastSplashDamage_Decreased"				"%s1% 濺射爆炸傷害"
 "Attrib_BurningTargetsChargeCrit"					"燃燒目標會積攢爆擊能量條"
 "Attrib_LimitedRange"								"武器擁有射擊距離限制"
 "Attrib_GainStoredCritsOnKill"						"擊殺時：積攢 %s1 個爆擊"
 "Attrib_HealOnKillCrit"								"爆擊擊殺時生命值 +%s1"
-"Attrib_InstantReloadOnDirectHit"					"精確命中時：立馬填裝 %s1 發彈匣"
-"Attrib_InstantReloadOnHit"							"擊中時：立馬填裝 %s1 發彈匣"
-"Attrib_InstantReloadOnDirectHitKill"				"精確命中擊殺時：立馬填裝 %s1 發彈匣"
-"Attrib_InstantReloadOnKill"						"擊殺時：立馬填裝 %s1 發彈匣"
+"Attrib_InstantReloadOnDirectHit"					"精確命中時：立即填裝 %s1 發彈匣"
+"Attrib_InstantReloadOnHit"							"擊中時：立即填裝 %s1 發彈匣"
+"Attrib_InstantReloadOnDirectHitKill"				"精確命中擊殺時：立即填裝 %s1 發彈匣"
+"Attrib_InstantReloadOnKill"						"擊殺時：立即填裝 %s1 發彈匣"
 "Attrib_ViewPunchOnHit"								"擊中時：搖晃目標視角"
 "Attrib_FlinchDecrease"								"受擊晃動降低 %s1%"
 "Attrib_FlinchIncrease"								"受擊晃動提高 +%s1%"
@@ -802,29 +802,29 @@
 "Attrib_CritVsBleed"								"對流血目標必定爆擊"
 "Attrib_MinicritWhileDisguised"						"偽裝時攻擊造成小爆擊"
 "Attrib_TakeMinicritsWhileDisguised"				"偽裝時受傷造成小爆擊"
-"Attrib_ObjectivesGiveMiniCrits"					"對佔領和競爭控制點的敵人或奪取情報的敵人和自身造成小爆擊"
+"Attrib_ObjectivesGiveMiniCrits"					"對正在佔領、防守控制點或攜帶情報的敵人造成小爆擊"
 "Attrib_HeadshotIsMinicrit"							"爆頭造成小爆擊"
 "Attrib_BuildingsMaxLevel"							"建築物的最大等級是 %s1"
 "Attrib_UpgradeCost"								"建築物需要 %s1 金屬來升級"
 "Attrib_Dispenser_Build_Rate"						"補給器建造速度增加 %s1%"
 "Attrib_JumpPad_Build_Rate"							"彈射板建造速度增加 %s1%"
-"Attrib_DispenserBuildCost"							"補給器建造只需 %s1% 金屬"
-"Attrib_SentrygunBuildCost"							"步哨槍建造只需 %s1% 金屬"
-"Attrib_JumpPadBuildCost"							"彈射板建造只需 %s1% 金屬"
+"Attrib_DispenserBuildCost"							"補給器建造金屬消耗 %s1%"
+"Attrib_SentrygunBuildCost"							"步哨防禦槍建造金屬消耗 %s1%"
+"Attrib_JumpPadBuildCost"							"彈射板建造金屬消耗 %s1%"
 "Attrib_NoPrimaryAmmoFromDispensersAlways"			"補給器不會給予彈藥"
 "Attrib_MetalOnSentryKill"							"步哨擊殺：+%s1 金屬"
-"Attrib_SentryKnockback_Increased"					"步哨槍造成的擊退效果 +%s1%"
-"Attrib_SentryKnockback_Decreased"					"步哨槍造成的擊退效果 -%s1%"
-"Attrib_SentryTurnRate_Increased"					"步哨槍轉向速度 +%s1%"
-"Attrib_SentryTurnRate_Decreased"					"步哨槍轉向速度 -%s1%"
-"Attrib_HealingMedigunReceivedBonus"		        "穿戴時：受到醫療槍的治療量 +%s1"
-"Attrib_HealingMedigunReceivedPenalty"		        "穿戴時：受到醫療槍的治療量 %s1"
-"Attrib_HealingMedigunReceivedActiveBonus"		    "手持時：受到醫療槍的治療量 +%s1"
-"Attrib_HealingMedigunReceivedActivePenalty"	    "手持時：受到醫療槍的治療量 %s1"
-"Attrib_HealingDispenserReceivedBonus"		        "穿戴時：受到補給器的治療量 +%s1"
-"Attrib_HealingDispenserReceivedPenalty"	        "穿戴時：受到補給器的治療量 %s1"
-"Attrib_HealingDispenserReceivedActiveBonus"	    "手持時：受到補給器的治療量 +%s1"
-"Attrib_HealingDispenserReceivedActivePenalty"	    "手持時：受到補給器的治療量 %s1"
+"Attrib_SentryKnockback_Increased"					"步哨防禦槍造成的擊退效果 +%s1%"
+"Attrib_SentryKnockback_Decreased"					"步哨防禦槍造成的擊退效果 %s1%"
+"Attrib_SentryTurnRate_Increased"					"步哨防禦槍轉向速度 +%s1%"
+"Attrib_SentryTurnRate_Decreased"					"步哨防禦槍轉向速度 -%s1%"
+"Attrib_HealingMedigunReceivedBonus"		        "穿戴時：受到醫療槍的治療量 +%s1%"
+"Attrib_HealingMedigunReceivedPenalty"		        "穿戴時：受到醫療槍的治療量 %s1%"
+"Attrib_HealingMedigunReceivedActiveBonus"		    "手持時：受到醫療槍的治療量 +%s1%"
+"Attrib_HealingMedigunReceivedActivePenalty"	    "手持時：受到醫療槍的治療量 %s1%"
+"Attrib_HealingDispenserReceivedBonus"		        "穿戴時：受到補給器的治療量 +%s1%"
+"Attrib_HealingDispenserReceivedPenalty"	        "穿戴時：受到補給器的治療量 %s1%"
+"Attrib_HealingDispenserReceivedActiveBonus"	    "手持時：受到補給器的治療量 +%s1%"
+"Attrib_HealingDispenserReceivedActivePenalty"	    "手持時：受到補給器的治療量 %s1%"
 "Attrib_DispenserCanOverhealOnWearer"				"穿戴時：可被補給器超量治療"
 "Attrib_DispenserCanOverhealOnActive"				"手持時：可被補給器超量治療"
 "Attrib_EverythingCanOverhealOnWearer"				"穿戴時：可被任何來源超量治療"
@@ -832,23 +832,23 @@
 "Attrib_NoCritHeals"								"無爆擊治療：治療非戰鬥人員不會增加治療速率"
 "Attrib_HealthKitsCanOverhealOnWearer"				"穿戴時：補血包可以超量治療"
 "Attrib_HealthKitsCanOverhealOnActive"				"手持時：補血包可以超量治療"
-"Attrib_HealingReceivedActiveBonus"					"手持時：受到治療者的治療量 +%s1"
-"Attrib_HealingReceivedActivePenalty"				"手持時：受到治療者的治療量 %s1"
-"Attrib_HealthFromPacks_Active_Increased"			"手持時：從補血包獲得的生命值 +%s1"
-"Attrib_HealthFromPacks_Active_Decreased"			"手持時：從補血包獲得的生命值 %s1"
+"Attrib_HealingReceivedActiveBonus"					"手持時：受到治療者的治療量 +%s1%"
+"Attrib_HealingReceivedActivePenalty"				"手持時：受到治療者的治療量 %s1%"
+"Attrib_HealthFromPacks_Active_Increased"			"手持時：從補血包獲得的生命值 +%s1%"
+"Attrib_HealthFromPacks_Active_Decreased"			"手持時：從補血包獲得的生命值 %s1%"
 "Attrib_DamageDelaysRegeneration"					"受傷時延遲生命恢復 %s1 秒"
 "Attrib_DestroyGrenadesDetonateOwn"					"可以引爆你自己的爆破物並摧毀敵方爆破物"
 "Attrib_HoldFirePreventDetonation"					"按住主要攻擊鍵：防止榴彈引爆"
-"Attrib_MiniCritAirborneEnemies"					"擊殺在空中的敵人造成小爆擊"
-"Attrib_CritAirborneEnemies"						"爆擊使敵人飛天"
+"Attrib_MiniCritAirborneEnemies"					"對空中的敵人造成小爆擊"
+"Attrib_CritAirborneEnemies"						"對空中的敵人造成爆擊"
 "Attrib_ModCritAirborneDirectHitOnly"				"對空中目標直擊造成爆擊"
-"Attrib_ObjectivesGiveCrits"						"對佔領和競爭控制點的敵人或奪取情報的敵人和自身造成爆擊"
+"Attrib_ObjectivesGiveCrits"						"對正在佔領、防守控制點或攜帶情報的敵人造成爆擊"
 "Attrib_AddAmmoOnDirectHit"							"精確命中時：獲得 %s1 發載彈"
 "Attrib_AddAmmoOnDirectHitKill"						"精確命中擊殺時：獲得 %s1 發載彈"
 "Attrib_AddAmmoOnKill"								"擊殺時：獲得 %s1 發載彈"
 "Attrib_MinicritVsWet"								"對溼身的玩家必定造成小爆擊"
 "Attrib_TakeMinicritsProjectileAirborne"			"在空中時會受到投擲物的小爆擊傷害"
-"Attrib_HealOnSmack"								"滿能量擊中隊友給予超量治療"
+"Attrib_HealOnSmack"								"滿能量擊中隊友將其完全治療"
 "Attrib_MultDamageCrit"								"爆擊傷害額外增加 %s1%"
 "Attrib_DropTeamHealthPackOnKill"					"擊殺敵人會掉落只有己方才能使用的補血包"
 "Attrib_PassiveAmmoHolstered"						"收起時被動裝填彈藥"
@@ -883,7 +883,7 @@
 "Attrib_HuntingRevolver_Explain_2"					"未瞄準時，爆頭會造成小爆擊"
 "Attrib_Minelayer_Explain_1"						"絆雷可以引發連鎖爆炸"
 "Attrib_Minelayer_Explain_2"						"絆雷的爆炸範圍與傷害提高"
-"Attrib_Minelayer_Explain_3"						"最多可同時激活 4 枚絆雷"
+"Attrib_Minelayer_Explain_3"						"最多可同時啟動 4 枚絆雷"
 
 // ----------------------------------------------------------------
 // Map strings
@@ -915,7 +915,7 @@
 
 // dom_oilcanyon
 "Oilcanyon_cap_A"   "控制點 A，峽谷"
-"Oilcanyon_cap_B"   "控制點 B，激光炮"
+"Oilcanyon_cap_B"   "控制點 B，雷射砲"
 "Oilcanyon_cap_C"   "控制點 C，精煉廠"
 
 // vip_trainyard
@@ -950,13 +950,13 @@
 "Krepost_attack_ylw"	"黃隊的大門打開了！"
 
 // td_caper
-"Caper_cap_A"	"控制點 A，激光炮"
-"Caper_cap_B"	"控制點 B，碉堡"
+"Caper_cap_A"	"控制點 A，雷射塔"
+"Caper_cap_B"	"控制點 B，發射井"
 "Caper_cap_C"	"控制點 C，下水道"
 
 // vipr_2bridge
-"2bridge_cap_A"	"紅隊橋樑"
-"2bridge_cap_B"	"藍隊橋樑"
+"2Bridge_cap_A"	"紅隊橋樑"
+"2Bridge_cap_B"	"藍隊橋樑"
 
 // vipr_drizzle
 "Drizzle_cap_A"	"紅隊礦井入口"
@@ -1067,8 +1067,8 @@
 "TF_VIP_Tutorial_Annotation_2"	"他會給身邊的隊友士氣加成\n還能給予隊友小爆擊效果！"
 "TF_VIP_Tutorial_Annotation_3"	"記住，他的生命比你的更重要，別讓刺客得手！"
 
-"Cant_cap_civilian_only"		"無法佔領\n只有VIP才能\n佔領這個控制點。"
-"Cant_cap_civilian_only_frozen"	"只有VIP才能\n佔領這個控制點。"
+"Cant_cap_civilian_only"		"只有 VIP 才能\n佔領這個控制點。"
+"Cant_cap_civilian_only_frozen"	"無法佔領\n只有 VIP 才能\n佔領這個控制點。"
 
 "TF_CantChangeClassAsVIP"		"作為 VIP 時無法更換兵種。"
 
@@ -1078,7 +1078,7 @@
 
 // VIP (Flags)
 "vip_bring_flag_here"	"把裝置帶到這裡來！"
-"vip_bring_flag"		"B將裝置帶到控制室！"
+"vip_bring_flag"		"將裝置帶到控制室！"
 
 "TF_VIP_TakeDeviceToPoint"		"將裝置帶到控制室！"
 "TF_VIP_TeamDeviceReturned"		"裝置已返回！去拿取它！"
@@ -1142,7 +1142,7 @@
 每回合開始時，各隊擁有的控制點會隨機分配。"
 
 // Payload Race (Four-Team)
-"4plr_goal"	"將推車移往敵方基地，然後摧毀，就能贏得勝利！"
+"4plr_goal"	"將你的彈頭車推到軌道終點即可獲勝！"
 
 "4plr_cap_red"	"紅隊的奪取點"
 "4plr_cap_blu"	"藍隊的奪取點"
@@ -1162,7 +1162,7 @@
 "TF_Arena_Team_SizeDecreased"	"%s1 隊伍人數已減至 %s2。"
 
 // Randomizer
-"TF_CantChangeClassDuringClassRandomizer"	"隨機職業期間無法變更職業。"
+"TF_CantChangeClassDuringClassRandomizer"	"隨機兵種期間無法變更兵種。"
 "Hint_randomizer_check_loadout"				"按下「%s1」鍵查看隨機裝備。"
 
 // ----------------------------------------------------------------
@@ -1186,11 +1186,11 @@
 "TF_IM_Steel_Pit"	"小心那個深坑！"
 
 // VIP Race
-"TF_IM_VIPR_Intro"	"歡迎來到「VIP 比賽」模式介紹"
+"TF_IM_VIPR_Intro"	"歡迎來到「VIP 比賽」模式"
 "TF_IM_VIPR_ToWin"	"要取勝，你必須護送 VIP 佔領敵方控制點..."
 "TF_IM_VIPR_Escape"	"...並在敵方行動前將他們安全護送到撤離區！"
 "TF_IM_VIPR_Death"	"若 VIP 陣亡，他們佔領的控制點將被重置"
-"TF_IM_VIPR_HUD"	"兩名 VIP 的狀態與進度會顯示在屏幕下方"
+"TF_IM_VIPR_HUD"	"兩名 VIP 的狀態與進度會顯示在螢幕下方"
 
 // ----------------------------------------------------------------
 // Scoreboard
@@ -1223,7 +1223,7 @@
 "TF_ScoreBoard_RevengesLabel"		"復仇："
 "TF_ScoreBoard_BonusLabel"			"獎勵："
 
-"TF_ScoreBoard_UberchargesLabel"	"Uber 能量部署："
+"TF_ScoreBoard_UberchargesLabel"	"UberCharge："
 "TF_ScoreBoard_TransportsLabel"		"傳送數："
 "TF_ScoreBoard_DestructionsLabel"	"破壞："
 "TF_ScoreBoard_HeadshotsLabel"		"爆頭："
@@ -1258,7 +1258,7 @@
 "Winpanel_YellowMVPs"		"黃隊 MVP："
 
 "Winreason_KOTHPointHeld"		"%s1 保持佔領控制點直到時間耗盡"
-"Winreason_PayloadPushed"		"%s1 將推車護送了最後的終點"
+"Winreason_PayloadPushed"		"%s1 將推車護送到了最後的終點"
 "Winreason_ArenaPointCaptured"	"%s1 佔領了控制點"
 "Winreason_RoundScoreLimit"		"%s1 已獲得 %s2 分"
 "Winreason_VIPEscaped"			"VIP 已撤離"
@@ -1296,7 +1296,7 @@
 "TF_Menu_ReportBug"			"錯誤回報"
 "TF_Menu_Donate"			"贊助"
 
- "TF_Menu_ShowFriends"		"顯示好友列表"
+"TF_Menu_ShowFriends"		"顯示好友列表"
 "TF_Menu_HideFriends"		"隱藏好友列表"
 
 "TF_Friends_Title"					"好友（%friend_count%）"
@@ -1483,7 +1483,7 @@
 "TF2C_Tooltip_CalloutBubbles"				"啟用後，大多數語音選單指令會顯示語音提示泡泡。"
 
 "TF_CenterFirePreference"         	"從中心區域發射子彈（首選）"
-"TF_CenterFirePreference_Tip"    	"若勾選，玩家的子彈生成位置 Y 座標將設為 0；需要玩家重新連接或處於旁觀狀態才能應用。"
+"TF_CenterFirePreference_Tip"    	"若勾選，玩家的子彈生成位置 Y 座標將設為 0；需要玩家重新連線或處於旁觀狀態才能應用。"
 "TF_BurningDeathAnim"				"啟用燃燒死亡動畫"
 "TF_BurningDeathAnim_Tip"			"若勾選，布娃娃在被火焰擊殺時會播放專屬的死亡動畫。"
 "TF_CombatTextBatchingWindow"		"戰鬥文本累積延遲時間"
@@ -1492,7 +1492,7 @@
 "TF_CombatTextDropShadow_Tip"		"啟用後，所有戰鬥數字都會顯示陰影效果，以便更清楚區分。"
 
 // ClassSpecific
-"TF_CyclopsDoubleTap"             	"爆破兵：啟用獨眼大炮雙擊引爆"
+"TF_CyclopsDoubleTap"             	"爆破兵：啟用獨眼大砲雙擊引爆"
 "TF_CyclopsDoubleTap_Tip"        	"勾選後，獨眼大砲射出的榴彈需再次按開火鍵才能引爆，而非鬆開開火鍵。"
 "TF_SniperBell"					    "狙擊手：狙擊槍會在充電完畢時發出提示聲響"
 "TF_SniperBell_Tip"					"狙擊槍充電完畢時播放音效。"
@@ -1545,7 +1545,7 @@
 /// ViewModel
 "TF_ViewModelFOV"                    "第一人稱模型視野"
 "TF_FlipViewModels"                  "翻轉第一人稱模型"
-"TF_FlipViewModels_Tip"				 "若勾選，将会镜像化第一人稱模型視野；需要玩家重新連接或處於旁觀狀態才能應用。"
+"TF_FlipViewModels_Tip"				 "若勾選，將會鏡像化第一人稱模型視野；需要玩家重新連線或處於旁觀狀態才能應用。"
 "TF_InvisibleArms"                   "使用隱形手臂模型"
 "TF_ViewModelOpacity"                "第一人稱模型透明度"
 "TF2C_Option_ViewmodelOffset"        "啟用第一人稱模型位置偏移"
@@ -1554,10 +1554,10 @@
 "TF2C_Option_ViewmodelOffsetZ"       "第一人稱模型 Z 軸偏移"
 
 // Misc
-"TF_ClassAutoKill"					"選擇玩家職業後自殺"
-"TF_ClassAutoKill_Tip"				"若勾選，你在重生點以外的地方更換職業將會立即自殺。\n\n若未勾選，你則會在下次重生時才更換職業。"
-"TF_ClassMenu_Music"				"兵種選擇菜單音樂"
-"TF_StreamerMode"					"啟用流媒體模式"
+"TF_ClassAutoKill"					"選擇玩家兵種後自殺"
+"TF_ClassAutoKill_Tip"				"若勾選，你在重生點以外的地方更換兵種將會立即自殺。\n\n若未勾選，你則會在下次重生時才更換兵種。"
+"TF_ClassMenu_Music"				"兵種選擇選單音樂"
+"TF_StreamerMode"					"啟用實況模式"
 "TF_StreamerMode_Tip"				"若勾選，禁用文字聊天，並匿名顯示所有玩家；還有你自己。"
 "TF_ModelMuzzleFlash"				"啟用測試版槍口火焰"
 "TF_ModelMuzzleFlash_Tip"			"若勾選，槍口火焰將以卡通模型替代粒子特效。"
@@ -1568,7 +1568,7 @@
 // MULTIPLAYER
 "GameUI_CrosshairAlpha"				"透明度"
 "TF_MessageAlert"				    "啟用文字聊天提示音效"
-"TF_MessageAlert_Tip"			    "若勾選，收到聊天消息時會播放提示音。"
+"TF_MessageAlert_Tip"			    "若勾選，收到聊天訊息時會播放提示音。"
 "TF_MessageVolume"				    "文字聊天提示音效音量"
 "TF_ChatCloseOnSend"				"傳送訊息後關閉聊天"
 "TF_ChatCloseOnSend_Tip"			"若勾選，傳送訊息後會自動關閉聊天視窗。"
@@ -1576,8 +1576,8 @@
 "TF2C_Option_Discord_ServerInfo_Tip" "啟用後，在 Discord Rich Presence 活動中顯示你目前所在的伺服器"
 "TF2C_Option_Discord_MapInfo"       "顯示地圖資訊"
 "TF2C_Option_Discord_MapInfo_Tip"   "啟用後，在 Discord Rich Presence 活動中顯示目前的地圖"
-"TF2C_Option_Discord_ClassInfo"     "顯示職業資訊"
-"TF2C_Option_Discord_ClassInfo_Tip" "啟用後，在 Discord Rich Presence 活動中顯示你目前使用的職業"
+"TF2C_Option_Discord_ClassInfo"     "顯示兵種資訊"
+"TF2C_Option_Discord_ClassInfo_Tip" "啟用後，在 Discord Rich Presence 活動中顯示你目前使用的兵種"
 "TF_DownloadFilter_Title"			"從伺服器下載的自訂檔案權限"
 "GameUI_DownloadFilter_All"			"允許所有自訂檔案"
 "GameUI_DownloadFilter_NoSounds"	"不允許自訂音效"
@@ -1654,7 +1654,7 @@
 "TF2C_ACHIEVEMENT_EXTINGUISH_BOMBLETS_NAME"				"生日大爆發"
 "TF2C_ACHIEVEMENT_EXTINGUISH_BOMBLETS_DESC"				"使用壓縮氣爆反彈並熄滅 20 個捆綁炸藥。"
 "TF2C_ACHIEVEMENT_KILL_SENTRY_WITH_NAILGUN_NAME"		"釘險萬分"
-"TF2C_ACHIEVEMENT_KILL_SENTRY_WITH_NAILGUN_DESC"		"使用釘槍摧毀 5 座步哨槍。"
+"TF2C_ACHIEVEMENT_KILL_SENTRY_WITH_NAILGUN_DESC"		"使用釘槍摧毀 5 座步哨防禦槍。"
 "TF2C_ACHIEVEMENT_BRICK_NAME"							"石專"
 "TF2C_ACHIEVEMENT_BRICK_DESC"							"..."
 "TF2C_ACHIEVEMENT_ANCHOR_DEATHKILL_NAME"				"與船同沉"
@@ -1666,7 +1666,7 @@
 "TF2C_ACHIEVEMENT_CYCLOPS_COMBO_NAME"					"連鎖爆裂"
 "TF2C_ACHIEVEMENT_CYCLOPS_COMBO_DESC"					"使用獨眼大砲的一次連擊爆炸擊殺至少 3 名敵人。"
 "TF2C_ACHIEVEMENT_SANDVICH_MINES_NAME"					"解除武裝"
-"TF2C_ACHIEVEMENT_SANDVICH_MINES_DESC"					"身為重裝兵，在不穿過地雷激光的情況下，安全觸發一顆已部署超過 5 秒的敵方地雷。"
+"TF2C_ACHIEVEMENT_SANDVICH_MINES_DESC"					"身為重裝兵，在不穿過地雷雷射的情況下，安全觸發一顆已部署超過 5 秒的敵方地雷。"
 "TF2C_ACHIEVEMENT_TAUNT_KILL_MIRV_NAME"					"1、1、1、呃..."
 "TF2C_ACHIEVEMENT_TAUNT_KILL_MIRV_DESC"					"因捆綁炸藥配置失誤而炸死一名敵人。"
 "TF2C_ACHIEVEMENT_AA_GUN_CHALLENGE_NAME"				"遏制政策"
@@ -1676,7 +1676,7 @@
 "TF2C_ACHIEVEMENT_JUMPPAD_STOMP_NAME"					"終端速度"
 "TF2C_ACHIEVEMENT_JUMPPAD_STOMP_DESC"					"使用彈射板後，落在敵人身上將其踩死。"
 "TF2C_ACHIEVEMENT_EXTEND_UBER_NAME"						"手術馬拉松"
-"TF2C_ACHIEVEMENT_EXTEND_UBER_DESC"						"將活力發射器的 UberCharge 延長至 12 秒。"
+"TF2C_ACHIEVEMENT_EXTEND_UBER_DESC"						"將再生癒合砲的 UberCharge 延長至 12 秒。"
 "TF2C_ACHIEVEMENT_CHEKHOV_SHOCK_NAME"					"它死定了！"
 "TF2C_ACHIEVEMENT_CHEKHOV_SHOCK_DESC"					"讓一名裝備契訶夫之拳的敵方重裝兵心臟病發作！"
 "TF2C_ACHIEVEMENT_HEADSHOT_KILL_MIDFLIGHT_NAME"			"空中喪命"
@@ -1694,7 +1694,7 @@
 "TF2C_ACHIEVEMENT_CHICKEN_ENVKILL_NAME"					"雞不可失"
 "TF2C_ACHIEVEMENT_CHICKEN_ENVKILL_DESC"					"追逐一隻雞，並利用環境將牠殺死。"
 "TF2C_ACHIEVEMENT_4TEAM_BACKSTAB_NAME"					"三面間諜"
-"TF2C_ACHIEVEMENT_4TEAM_BACKSTAB_DESC"					"在四隊制模式的一回閤中，背刺來自其餘三個敵對隊伍的玩家。"
+"TF2C_ACHIEVEMENT_4TEAM_BACKSTAB_DESC"					"在四隊制模式的一回合中，背刺來自其餘三個敵對隊伍的玩家。"
 "TF2C_ACHIEVEMENT_HOLD_ALLPOINTS_DOMINATION_NAME"		"全面統治"
 "TF2C_ACHIEVEMENT_HOLD_ALLPOINTS_DOMINATION_DESC"		"在一回合統治模式中，讓你的隊伍擁有所有控制點。"
 "TF2C_ACHIEVEMENT_SHAME_NAME"							"恥辱徽章"
@@ -1707,7 +1707,7 @@
 "TF2C_ACHIEVEMENT_JUMPPAD_PROGRESSION_NAME"				"粉絲福利"
 "TF2C_ACHIEVEMENT_JUMPPAD_PROGRESSION_DESC"				"讓其他玩家使用你的彈射板 1000 次。"
 "TF2C_ACHIEVEMENT_JUMPPAD_PROGRESSION_ASSIST_NAME"		"彈射起步"
-"TF2C_ACHIEVEMENT_JUMPPAD_PROGRESSION_ASSIST_DESC"		"讓隊友在使用你的彈射板後不久後累計取得 20 次擊殺。"
+"TF2C_ACHIEVEMENT_JUMPPAD_PROGRESSION_ASSIST_DESC"		"讓隊友在使用你的彈射板後不久累計取得 20 次擊殺。"
 "TF2C_ACHIEVEMENT_VIP_PROTECT_UNSEEN_NAME"				"幕後之主"
 "TF2C_ACHIEVEMENT_VIP_PROTECT_UNSEEN_DESC"				"作為平民，在掩體後方協助隊友承受敵人 2000 點傷害。"
 "TF2C_ACHIEVEMENT_VIP_TEAMMATE_KILLSTREAK_NAME"			"最佳老闆"
@@ -1723,9 +1723,9 @@
 "TF2C_ACHIEVEMENT_HARVESTER_COUNTER_LOW_HEALTH_NAME"	"毋懼死神"
 "TF2C_ACHIEVEMENT_HARVESTER_COUNTER_LOW_HEALTH_DESC"	"擊殺手持收割者的敵方火焰兵，讓 5 名隊友免於被燒死。"
 "TF2C_ACHIEVEMENT_HEAVY_SHOTGUN_CRITS_NAME"				"契訶夫的什麼？"
-"TF2C_ACHIEVEMENT_HEAVY_SHOTGUN_CRITS_DESC"				"作為重裝兵，使用霰彈槍取得 10 次爆擊擊殺。"
+"TF2C_ACHIEVEMENT_HEAVY_SHOTGUN_CRITS_DESC"				"作為重裝兵，使用散彈槍取得 10 次爆擊擊殺。"
 "TF2C_ACHIEVEMENT_BATTLE_MEDIC_NAME"					"戳破幻象"
-"TF2C_ACHIEVEMENT_BATTLE_MEDIC_DESC"					"使用活力發射器對自己進行 UberCharge 時取得 5 次擊殺。"
+"TF2C_ACHIEVEMENT_BATTLE_MEDIC_DESC"					"使用再生癒合砲對自己進行 UberCharge 時取得 5 次擊殺。"
 "TF2C_ACHIEVEMENT_CANEASSIST_NAME"						"迅猛行動"
 "TF2C_ACHIEVEMENT_CANEASSIST_DESC"						"作為平民，利用德比手杖的速度加成，協助盟友擊殺 50 名敵人。"
 
@@ -1733,8 +1733,8 @@
 // Discord Rich Presence
 // ----------------------------------------------------------------
 
-"Discord_InMenu"					"在主菜單中"
-"Discord_InMenu_ToolTip"			"主菜單"
+"Discord_InMenu"					"在主選單中"
+"Discord_InMenu_ToolTip"			"主選單"
 "Discord_IsLoading"					"目前正在載入..."
 "Discord_IsLoading_ToolTip"			"載入中..."
 "Discord_InOfficialMap"				"官方地圖：%s1"
@@ -1778,7 +1778,16 @@
 // MOTD titles
 // ----------------------------------------------------------------
 
-"TF_Welcome_birthday"			"歡迎，祝絕地要塞2生日樂!"
-"TF_Welcome_qwtf_birthday"		"歡迎，祝 QWTF 生日樂!"
+"TF_Welcome_birthday"			"歡迎，祝絕地要塞2生日快樂!"
+"TF_Welcome_qwtf_birthday"		"歡迎，祝 QWTF 生日快樂！"
+
+// ----------------------------------------------------------------
+// Lore overrides
+// ----------------------------------------------------------------
+"TF_HALLOWEEN_BOSS_DEATHCAM_NAME"	"連馬都沒有的無頭騎士"
+"TF_HALLOWEEN_BOSS_WARN_AGGRO"		"你激怒了連馬都沒有的無頭騎士！"
+"TF_Halloween_Boss_Appeared"		"連馬都沒有的無頭騎士出現了！\n"
+"TF_Halloween_Boss_Killed"			"連馬都沒有的無頭騎士被擊敗了！\n"
+"TF_Halloween_Boss_Killers"			"%s1擊敗了連馬都沒有的無頭騎士！\n"
 }
 }

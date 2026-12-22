@@ -951,7 +951,7 @@
 
 // td_caper
 "Caper_cap_A"	"控制点A，激光炮"
-"Caper_cap_B"	"控制点B，碉堡"
+"Caper_cap_B"	"控制点B，发射井"
 "Caper_cap_C"	"控制点C，下水道"
 
 // vipr_2bridge
@@ -1653,7 +1653,7 @@
 "TF2C_ACHIEVEMENT_TRANQ_MELEE_KILL_DESC"				"作为间谍，使用近战武器杀死 10 名被麻醉的玩家。"
 "TF2C_ACHIEVEMENT_EXTINGUISH_BOMBLETS_NAME"				"生日冷场派对"
 "TF2C_ACHIEVEMENT_EXTINGUISH_BOMBLETS_DESC"				"使用压缩空气吹灭 20 个集束小炸药。"
-"TF2C_ACHIEVEMENT_KILL_SENTRY_WITH_NAILGUN_NAME"		"钉破防线"
+"TF2C_ACHIEVEMENT_KILL_SENTRY_WITH_NAILGUN_NAME"		"步步钉心"
 "TF2C_ACHIEVEMENT_KILL_SENTRY_WITH_NAILGUN_DESC"		"使用钉枪摧毁 5 座步哨枪炮塔。"
 "TF2C_ACHIEVEMENT_BRICK_NAME"							"石专"
 "TF2C_ACHIEVEMENT_BRICK_DESC"							"..."
@@ -1780,5 +1780,14 @@
 
 "TF_Welcome_birthday"			"欢迎，祝军团要塞2生日快乐！"
 "TF_Welcome_qwtf_birthday"		"欢迎，祝 QWTF 生日快乐！"
+
+// ----------------------------------------------------------------
+// Lore overrides
+// ----------------------------------------------------------------
+"TF_HALLOWEEN_BOSS_DEATHCAM_NAME"	"脱缰的无头骑士"
+"TF_HALLOWEEN_BOSS_WARN_AGGRO"		"你激怒了脱缰的无头骑士！"
+"TF_Halloween_Boss_Appeared"		"脱缰的无头骑士出现了！\n"
+"TF_Halloween_Boss_Killed"			"脱缰的无头骑士被击败了！\n"
+"TF_Halloween_Boss_Killers"			"%s1击败了脱缰的无头骑士！\n"
 }
 }
