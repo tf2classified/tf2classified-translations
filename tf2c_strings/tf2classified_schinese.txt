@@ -395,7 +395,7 @@
 "Tip_6_14"		"作为机枪手，你的高射炮能造成高爆发伤害，是应对聚集敌人和清理掩体背后目标的理想武器。"
 "Tip_6_15"		"作为机枪手，高射炮能对空中的敌人造成迷你爆击。用它击落士兵或者使用跳板的敌人。"
 "Tip_6_16"		"作为机枪手，契诃夫之拳能在成功击中目标时储存最多 3 次爆击。你可以将存储的爆击与任意武器搭配使用！"
-"Tip_6_17"		"作为机枪手，契诃夫之拳会让你受到敌人近战攻击时的爆击伤害。在近战中要小心谨慎。"
+"Tip_6_17"		"作为机枪手，契诃夫之拳必定让你受到敌人近战攻击时的爆击伤害。在近战中要小心谨慎。"
 
 // Pyro
 "Tip_7_Count"	"15"
@@ -607,7 +607,7 @@
 "TF_Weapon_Huntsman_Desc"	"骑士精神都到哪儿去了？"
 // Gunboats
 "TF_Weapon_Gunboats"				"炮艇"
-"TF_Weapon_Gunboats_Desc_Soldier"	"一双灌铅的鞋！某个想在军队体检中作弊的人才会穿这个。"
+"TF_Weapon_Gunboats_Desc_Soldier"	"一双灌铅的鞋！非常适合想在参军体检里作弊的家伙。"
 "TF_Weapon_Gunboats_Desc_Demoman"	"这靴子看着太棒了，就算是钉子扎进脚底你也感觉不到。"
 
 // ----------------------------------------------------------------
@@ -634,7 +634,7 @@
 "TF_Weapon_TranquilizerGun_Desc"	"祝你好梦，亲爱的。"
 // Dynamite Pack
 "TF_Weapon_DynamitePack"		"集束炸药"
-"TF_Weapon_DynamitePack_Desc"	"你明天就知道什么叫碎尸万段了。"
+"TF_Weapon_DynamitePack_Desc"	"你明天就会被炸碎了。"
 // Coilgun
 "TF_Weapon_Coilgun"			"线圈枪"
 "TF_Weapon_Coilgun_Desc"	"不是牛排，照样可以把你烤得滋滋作响。"
@@ -775,7 +775,7 @@
 "Attrib_MoveSpeed_Bonus_Cloaked"					"隐身时 +%s1% 移动速度"
 "Attrib_LoseCloakOnDamage"							"隐身时受伤 -%s1% 隐身能量"
 "Attrib_TranqOnHit"									"击中时：给予受害者色盲效果，并在 %s1 秒内降低目标的移动速度和武器开火速度\n被麻醉的敌人受到近战攻击必定造成爆击伤害"
-"Attrib_CloakRegenDisabled"							"不会主动恢复隐身能量"
+"Attrib_CloakRegenDisabled"							"不会被动恢复隐身能量"
 "Attrib_FishwhackerSweep"							"对附近的敌人产生击退"
 "Attrib_SelfKnockbackAffectedByDamageBoostModifier"	"对自身的击退作用受伤害增益影响"
 "Attrib_ApplySelfKnockbackSwing"					"挥舞时给自己一个反向击退"
@@ -814,7 +814,7 @@
 "Attrib_NoPrimaryAmmoFromDispensersAlways"			"补给器不提供弹药"
 "Attrib_MetalOnSentryKill"							"步哨击杀：+%s1 金属"
 "Attrib_SentryKnockback_Increased"					"步哨枪击退效果 +%s1%"
-"Attrib_SentryKnockback_Decreased"					"步哨枪击退效果 %s1% "
+"Attrib_SentryKnockback_Decreased"					"步哨枪击退效果 %s1%"
 "Attrib_SentryTurnRate_Increased"					"步哨枪转向锁定速度 +%s1%"
 "Attrib_SentryTurnRate_Decreased"					"步哨枪转向锁定速度减少 %s1%"
 "Attrib_HealingMedigunReceivedBonus"				"穿戴时：受到医疗枪的治疗量 +%s1%"
@@ -877,7 +877,7 @@
 "Attrib_NoDmgFalloff"								"伤害不会受到距离衰减"
 "Attrib_ReloadTimeDecreasedWhileRJ"					"火箭跳时装填速度提高 %s1%"
 "Attrib_DmgCritFalloff"								"爆击伤害受距离影响"
-"Attrib_BurnTimeSelf"								"所有武器的后续燃烧时间 %s1% "
+"Attrib_BurnTimeSelf"								"所有武器的后续燃烧时间 %s1%"
 "Attrib_BurnDmgSelf"								"所有武器的后续燃烧伤害 %s1%"
 "Attrib_HuntingRevolver_Explain_1"					"爆头不受瞄准影响"
 "Attrib_HuntingRevolver_Explain_2"					"未瞄准时爆头造成迷你爆击伤害"
@@ -950,7 +950,7 @@
 "Krepost_attack_ylw"	"黄队的大门打开了！"
 
 // td_caper
-"Caper_cap_A"	"控制点A，激光炮"
+"Caper_cap_A"	"控制点A，激光塔"
 "Caper_cap_B"	"控制点B，发射井"
 "Caper_cap_C"	"控制点C，下水道"
 
@@ -1374,17 +1374,17 @@
 "TF2c_KeyboardCategory_Extra"			"额外选项"
 "TF2c_UseDefaultsButton"				"重设绑定"
 "TF_ClassSkill_Spy_Spywalk"				"间谍：伪装奔跑"
-"TF_Voice_Menu_0_0"						"语音指令： 医生！"
-"TF_Voice_Menu_0_1"						"语音指令： 谢谢！"
-"TF_Voice_Menu_1_0"						"语音指令： 敌人来袭"
-"TF_Voice_Menu_1_1"						"语音指令： 当心间谍！"
-"TF_Voice_Menu_1_2"						"语音指令： 前面有步哨！"
-"TF_Voice_Menu_1_3"						"语音指令： 这里需要传送装置"
-"TF_Voice_Menu_1_4"						"语音指令： 这里需要补给器"
-"TF_Voice_Menu_1_5"						"语音指令： 这里需要步哨"
-"TF_Voice_Menu_1_6"						"语音指令： 激活 UberCharge！"
+"TF_Voice_Menu_0_0"						"语音指令：医生！"
+"TF_Voice_Menu_0_1"						"语音指令：谢谢！"
+"TF_Voice_Menu_1_0"						"语音指令：敌人来袭"
+"TF_Voice_Menu_1_1"						"语音指令：当心间谍！"
+"TF_Voice_Menu_1_2"						"语音指令：前面有步哨！"
+"TF_Voice_Menu_1_3"						"语音指令：这里需要传送装置"
+"TF_Voice_Menu_1_4"						"语音指令：这里需要补给器"
+"TF_Voice_Menu_1_5"						"语音指令：这里需要步哨"
+"TF_Voice_Menu_1_6"						"语音指令：激活 UberCharge！"
 "TF_Voice_Menu_1_7"						"语音指令：（医生）UberCharge 就绪状态"
-"TF_Voice_Menu_2_0"						"语音指令： 救命！"
+"TF_Voice_Menu_2_0"						"语音指令：救命！"
 "TF_Spec_Next"							"循环目标（往前）"
 "TF_Spec_Prev"							"循环目标（往后）"
 "TF_Spec_Mode"							"切换旁观者模式"
