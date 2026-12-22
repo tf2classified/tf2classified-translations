@@ -634,7 +634,7 @@
 "TF_Weapon_TranquilizerGun_Desc"	"祝你做個好夢，親愛的。"
 // Dynamite Pack
 "TF_Weapon_DynamitePack"		"捆綁炸藥"
-"TF_Weapon_DynamitePack_Desc"	"明天你就知道下場了。"
+"TF_Weapon_DynamitePack_Desc"	"明天你就等著被炸碎吧。"
 // Coilgun
 "TF_Weapon_Coilgun"			"充能手槍"
 "TF_Weapon_Coilgun_Desc"	"雖然你不是牛排，但保證讓你嗞嗞作響。"
