@@ -193,10 +193,10 @@
 "TF_playerid_civiliancharge_wpn"		"Bancando: %s1 (%s2%)"
 
 // Buildings
-"TF_playerid_object"					"%s1: construção de %s2"
-"TF_playerid_object_diffteam"			"%s1 do inimigo: construção de %s2"
-"TF_playerid_object_mini"				"Mini-%s1: construção de %s2"
-"TF_playerid_object_mode"				"%s1 - %s3: construção de %s2"
+"TF_playerid_object"					"%s1 de %s2"
+"TF_playerid_object_diffteam"			"%s1 inimigo(a) de %s2"
+"TF_playerid_object_mini"				"Mini-%s1 de %s2"
+"TF_playerid_object_mode"				"%s3 do %s1 de %s2"
 "TF_playerid_object_ownerless"			"%s1"
 
 "TF_playerid_object_building"			"Construindo..."
