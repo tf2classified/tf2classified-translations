@@ -346,9 +346,9 @@
 "Tip_4_11"		"身為爆破兵，鐵砲護靴能減少爆炸跳自傷，想快速到位就裝上它！"
 "Tip_4_12"		"身為爆破兵，埋雷者能放感應地雷，敵人靠近就會引爆。用它來搭建自動化防禦！"
 // Double Down
-"Tip_4_13"		"身為爆破兵，獨眼大砲的榴彈需手動引爆，在爆炸之前把握時機進行榴彈跳躍或者用來設置陷阱。"
-"Tip_4_14"		"身為爆破兵，獨眼大砲可瞬間引爆自己發射的爆炸物和捆綁炸藥，大膽進攻！用爆炸連殺敵人更有效率！"
-"Tip_4_15"		"身為爆破兵，獨眼大砲也能清掉敵人的黏彈、捆綁炸藥和地雷，方便清場。"
+"Tip_4_13"		"身為爆破兵，獨眼巨砲的榴彈需手動引爆，在爆炸之前把握時機進行榴彈跳躍或者用來設置陷阱。"
+"Tip_4_14"		"身為爆破兵，獨眼巨砲可瞬間引爆自己發射的爆炸物和捆綁炸藥，大膽進攻！用爆炸連殺敵人更有效率！"
+"Tip_4_15"		"身為爆破兵，獨眼巨砲也能清掉敵人的黏彈、捆綁炸藥和地雷，方便清場。"
 
 // Medic
 "Tip_5_Count"	"16"
@@ -462,8 +462,8 @@
 "Tip_9_15"		"身為工程師，升級後的傳送裝置充能更快，可以使你的隊伍持續壓制敵方。"
 "Tip_9_16"		"身為工程師，使用扳手敲打傳送裝置的出入口，即可修理並升級傳送裝置兩端。"
 // Death & Taxes
-"Tip_9_17"		"身為工程師，充能手槍的子彈在充滿能量後會在牆壁上反彈，造成額外傷害。"
-"Tip_9_18"		"身為工程師，充能手槍充能過載時會爆炸。利用爆炸的推力到達平時無法到達的區域。"
+"Tip_9_17"		"身為工程師，線圈炮的子彈在充滿能量後會在牆壁上反彈，造成額外傷害。"
+"Tip_9_18"		"身為工程師，線圈炮充能過載時會爆炸。利用爆炸的推力到達平時無法到達的區域。"
 // Fight or Flight
 "Tip_9_19"		"身為工程師，彈射板可以讓你和隊友到達更高的地方。仔細考慮部署位置，幫助速度較慢的隊友更快抵達高處。"
 "Tip_9_20"		"身為工程師，彈射板能讓隊友以強力推進跳躍。把它們放在可快速移動的區域更有效。"
@@ -636,7 +636,7 @@
 "TF_Weapon_DynamitePack"		"捆綁炸藥"
 "TF_Weapon_DynamitePack_Desc"	"明天你就等著被炸碎吧。"
 // Coilgun
-"TF_Weapon_Coilgun"			"充能手槍"
+"TF_Weapon_Coilgun"			"線圈炮"
 "TF_Weapon_Coilgun_Desc"	"雖然你不是牛排，但保證讓你嗞嗞作響。"
 // Mine Layer
 "TF_Weapon_MineLayer"		"埋雷者"
@@ -685,7 +685,7 @@
 "TF_Weapon_DerbyCane"		"德比手杖"
 "TF_Weapon_DerbyCane_Desc"	"有沒有幹勁了，小子？最好是有。"
 // Cyclops
-"TF_Weapon_Cyclops"			"獨眼大砲"
+"TF_Weapon_Cyclops"			"獨眼巨砲"
 "TF_Weapon_Cyclops_Desc"	"盲人國裡，獨眼就是王。"
 
 // ----------------------------------------------------------------
@@ -1224,7 +1224,7 @@
 "TF_ScoreBoard_BonusLabel"			"獎勵："
 
 "TF_ScoreBoard_UberchargesLabel"	"UberCharge："
-"TF_ScoreBoard_TransportsLabel"		"傳送數："
+"TF_ScoreBoard_TransportsLabel"		"傳送/彈射板："
 "TF_ScoreBoard_DestructionsLabel"	"破壞："
 "TF_ScoreBoard_HeadshotsLabel"		"爆頭："
 "TF_ScoreBoard_BackstabsLabel"		"背刺："
@@ -1492,8 +1492,8 @@
 "TF_CombatTextDropShadow_Tip"		"啟用後，所有戰鬥數字都會顯示陰影效果，以便更清楚區分。"
 
 // ClassSpecific
-"TF_CyclopsDoubleTap"             	"爆破兵：啟用獨眼大砲雙擊引爆"
-"TF_CyclopsDoubleTap_Tip"        	"勾選後，獨眼大砲射出的榴彈需再次按開火鍵才能引爆，而非鬆開開火鍵。"
+"TF_CyclopsDoubleTap"             	"爆破兵：啟用獨眼巨砲雙擊引爆"
+"TF_CyclopsDoubleTap_Tip"        	"勾選後，獨眼巨砲射出的榴彈需再次按開火鍵才能引爆，而非鬆開開火鍵。"
 "TF_SniperBell"					    "狙擊手：狙擊槍會在充電完畢時發出提示聲響"
 "TF_SniperBell_Tip"					"狙擊槍充電完畢時播放音效。"
 "TF_ZoomSensitivityRatio"			"狙擊手：瞄準鏡靈敏度比例"
@@ -1664,7 +1664,7 @@
 "TF2C_ACHIEVEMENT_HARVESTER_DECAP_SINGLE_LIFE_NAME"		"斬首狂熱"
 "TF2C_ACHIEVEMENT_HARVESTER_DECAP_SINGLE_LIFE_DESC"		"在一次生命中使用收割者斬首 3 名敵人。"
 "TF2C_ACHIEVEMENT_CYCLOPS_COMBO_NAME"					"連鎖爆裂"
-"TF2C_ACHIEVEMENT_CYCLOPS_COMBO_DESC"					"使用獨眼大砲的一次連擊爆炸擊殺至少 3 名敵人。"
+"TF2C_ACHIEVEMENT_CYCLOPS_COMBO_DESC"					"使用獨眼巨砲的一次連擊爆炸擊殺至少 3 名敵人。"
 "TF2C_ACHIEVEMENT_SANDVICH_MINES_NAME"					"解除武裝"
 "TF2C_ACHIEVEMENT_SANDVICH_MINES_DESC"					"身為重裝兵，在不穿過地雷雷射的情況下，安全觸發一顆已部署超過 5 秒的敵方地雷。"
 "TF2C_ACHIEVEMENT_TAUNT_KILL_MIRV_NAME"					"1、1、1、呃..."

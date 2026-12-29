@@ -128,8 +128,8 @@
 
 // Demoman
 "ClassTips_4_Count"			"2"
-"ClassTips_4_1"				"敌人靠近粘性炸弹时，远程引爆它！"
-"ClassTips_4_2"				"在脚下放置粘性炸弹，跳起时将其引爆，进行粘弹跳！"
+"ClassTips_4_1"				"敌人靠近黏性炸弹时，远程引爆它！"
+"ClassTips_4_2"				"在脚下放置黏性炸弹，跳起时将其引爆，进行黏弹跳！"
 
 // Medic
 "ClassTips_5_Count"			"3"
@@ -320,7 +320,7 @@
 // Stock
 "Tip_3_6"		"作为士兵，时刻确保你的火箭发射器装好弹药。任何时候都可以按 %reload% 填充弹药。"
 "Tip_3_7"		"作为士兵，在战斗中，可以使用你的霰弹枪作战以保存火箭弹，避免在战斗中装填火箭发射器。"
-"Tip_3_8"		"作为士兵，你可以使用铲子在近距离造成持续伤害，从而避免溅射伤害。"
+"Tip_3_8"		"作为士兵，你可以使用铁锹在近距离造成持续伤害，从而避免溅射伤害。"
 // Death & Taxes
 "Tip_3_9"		"作为士兵，炮艇能极大地减少由火箭跳带来的伤害。这在占据有利位点和移动的时候尤为重要。"
 "Tip_3_10"		"作为士兵，你的 R.P.G. 发射的火箭弹可以越过掩体直接打击敌人，发射前请务必仔细瞄准！"
@@ -331,7 +331,7 @@
 // Demoman
 "Tip_4_Count"	"15"
 // Generic
-"Tip_4_1"		"作为爆破手，你可以按 %attack2% 远程引爆粘弹或消除地雷布设器布设的地雷。"
+"Tip_4_1"		"作为爆破手，你可以按 %attack2% 远程引爆黏弹或消除地雷布设器布设的地雷。"
 "Tip_4_2"		"作为爆破手，在使用黏性炸弹发射器时，你可以按 %attack% 发射黏性炸弹，然后按 %attack2% 引爆。在脚下引爆爆炸物来跳得更高。"
 "Tip_4_3"		"作为爆破手，在爆炸跳跃时蹲下，可以跳得更高。"
 // Stock
@@ -348,7 +348,7 @@
 // Double Down
 "Tip_4_13"		"作为爆破手，独眼巨炮的榴弹只会在你引爆时爆炸，在引爆时把握时机进行爆炸跳跃或者用来布置致命陷阱！"
 "Tip_4_14"		"作为爆破手，独眼巨炮会瞬间引爆你自己发射的爆炸物和集束炸药。大胆发动进攻，试着使用连续爆破击杀敌人！"
-"Tip_4_15"		"作为爆破手，你可以使用独眼巨炮将敌方附近的粘弹、集束炸药和地雷一并清除。"
+"Tip_4_15"		"作为爆破手，你可以使用独眼巨炮将敌方附近的黏弹、集束炸药和地雷一并清除。"
 
 // Medic
 "Tip_5_Count"	"16"
@@ -782,7 +782,7 @@
 "Attrib_AirblastSelfKnockback"						"压缩空气对使用者造成击退"
 "Attrib_ProximityMine"								"绊雷在敌人接触到激光时引爆"
 "Attrib_AltFire_FizzleMines"						"辅助开火能力：消除附近的所有绊雷"
-"Attrib_NoStickyChargeTime"							"无粘弹蓄力时间"
+"Attrib_NoStickyChargeTime"							"无黏弹蓄力时间"
 "Attrib_BlastSplashDamage_Decreased"				"%s1% 溅射爆炸伤害"
 "Attrib_BurningTargetsChargeCrit"					"燃烧目标会积攒能量条获得爆击"
 "Attrib_LimitedRange"								"此武器拥有距离限制"
@@ -1115,7 +1115,7 @@
 
 "vipr_cap_wrong_vip"	"占领敌方的控制点，蠢货！"
 "vipr_own_civ_death"	"你的 VIP 已被淘汰！保护他！"
-"vipr_their_civ_death"	"干的好！他们的 VIP 被淘汰了！"
+"vipr_their_civ_death"	"干得好！他们的 VIP 被淘汰了！"
 "vipr_cap_a_reset"		"控制点 A 已被重置！"
 "vipr_cap_b_reset"		"控制点 B 已被重置！"
 "vipr_cap_a_reset_vip"	"你死了！控制点 A 已被重置！"
@@ -1224,7 +1224,7 @@
 "TF_ScoreBoard_BonusLabel"			"奖励："
 
 "TF_ScoreBoard_UberchargesLabel"	"UberCharge："
-"TF_ScoreBoard_TransportsLabel"		"传送装置："
+"TF_ScoreBoard_TransportsLabel"		"传送/跳板："
 "TF_ScoreBoard_DestructionsLabel"	"破坏："
 "TF_ScoreBoard_HeadshotsLabel"		"爆头："
 "TF_ScoreBoard_BackstabsLabel"		"背刺："
@@ -1302,8 +1302,8 @@
 "TF_Friends_Title"					            "好友（%friend_count%）"
 "TF_Friends_Status_InTF2C"		                "正在游玩军团要塞2：秘典"
 "TF_Friends_Status_Idle_InTF2C"	                "在军团要塞2：秘典里闲置"
-"TF_Friends_Status_InMod"		                "正在游玩其他游戏模式"
-"TF_Friends_Status_Idle_InMod"	                "在其他游戏模式里闲置"
+"TF_Friends_Status_InMod"		                "正在游玩其他模组"
+"TF_Friends_Status_Idle_InMod"	                "在其他模组里闲置"
 "TF_Friends_Status_InGame"		                "正在游玩其他游戏"
 "TF_Friends_Status_Idle"		                "在其他游戏里闲置"
 "TF_Friends_Status_Online"		                "在线"
