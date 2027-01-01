@@ -33,21 +33,34 @@
 "Chat_Voice"			"(ГОЛОС) "
 
 // Chat Printouts
-"TF_Team_Balanced"					"Игрок %s1 был перемещён в команду %s2"
-"TF_Autobalance_TeamChangeDone"		"Вы были перемещены в команду %s1"
-"TF_Name_Change"					"* %s1 меняет имя на %s2"
-
 "TF_Joined_Game"					"%s1 вступает в игру"
 "TF_Left_Game"						"%s1 покидает игру (%s2)"
 "TF_Joined_Team"					"%s1 присоединяется к команде %s2"
+"TF_Name_Change"					"* %s1 меняет имя на %s2"
+
+"TF_Team_Balanced"					"Игрок %s1 был перемещён в команду %s2"
+"TF_Autobalance_TeamChangeDone"		"Вы были перемещены в команду %s1"
+
+"TF_VIP_Assigned"				    "%s1 теперь VIP!"
+
 "TF_Joined_AutoTeam" 				"%s1 автоматически присоединяется к команде %s2"
 "TF_AutoBalanced"					"%s1 переходит в команду %s2 для сохранения игрового баланса"
 "TF_AutoBalance_Warning"			"Нарушен баланс команд"
 
-"TF_VIP_Assigned"				"%s1 теперь VIP!"
-
 // Chat Filters
 "Chat_Filter_Voice"		"Голосовые команды"
+
+// ----------------------------------------------------------------
+// Scrambling
+// ----------------------------------------------------------------
+
+"TF_Scramble_ScoreDiff"			"Команды будут автоматически перемешаны (Большой разрыв по очкам между командами)"
+"TF_Scramble_NoCap"				"Команды будут автоматически перемешаны (Недостаточный прогресс выполнения цели в этом раунде)"
+"TF_Scramble_WinStreak"			"Команды будут автоматически перемешаны (Команда %s1 выиграла %s2 раз подряд)"
+"TF_Scramble_Manual_NextRound"	"Перемешивание команд вручную назначенно на следующий раунд"
+"TF_Scramble_NextRound"			"Перемешивание команд назначенно на следующий раунд"
+"TF_Scramble_Manual_Now"		"Команды перемешиваются вручную"
+"TF_Scramble_Now"				"Команды перемешиваются"
 
 // ----------------------------------------------------------------
 // General
@@ -65,6 +78,11 @@
 
 // Player list dialog
 "TF_Volume_Generic"			"Громкость:"
+
+// ----------------------------------------------------------------
+// Steam Timeline
+// ----------------------------------------------------------------
+"TF_Timeline_Ubercharge"    "Вы использовали убер-заряд"
 
 // ----------------------------------------------------------------
 // Teams
@@ -91,17 +109,73 @@
 
 "TF_Special"	"ОСОБЕННЫЙ"
 
+// Scout
+"ClassTips_1_Count"			"1"
+"ClassTips_1_1"				"Совершайте двойные прыжки в воздухе!"
+
+"ClassTips_1_Count_Escort"	"1"
+"ClassTips_1_1_Escort"		"Толкайте вагонетку быстрее других классов!"
+
+"ClassTips_1_Count_default"	"1"
+"ClassTips_1_1_default"		"Захватывайте точки быстрее других классов!"
+
+// Sniper
+"ClassTips_2_Count"			"2"
+"ClassTips_2_1"				"Прицельтесь в вашу Снайперскую Винтовку, чтобы зарядить увеличенный урон!"
+"ClassTips_2_2"				"Цельтесь в голову для нанесения критического урона!"
+
+// Soldier
+"ClassTips_3_Count"			"2"
+"ClassTips_3_1"				"Стреляйте ракетами под ноги ваших врагов!"
+"ClassTips_3_2"				"Стреляйте из Ракетомёта под свои ноги в прыжке, чтобы прыгнуть ещё выше!"
+
+// Demoman
+"ClassTips_4_Count"			"2"
+"ClassTips_4_1"				"Удалённо взрывайте ваши бомбы-липучки, когда враги будут рядом с ними!"
+"ClassTips_4_2"				"Подорвите бомбы-липучки под своими ногами в прыжке, чтобы прыгнуть ещё выше!"
+
+// Medic
+"ClassTips_5_Count"			"3"
+"ClassTips_5_1"				"Лечите своих союзников и заполняйте шкалу убер-заряда!"
+"ClassTips_5_2"				"Используйте полный убер-заряд, чтобы получить неуязвимость себе и цели вашей Лечебной пушки!"
+"ClassTips_5_3"				"Пассивно восстанавливайте своё здоровье!"
+
+// Heavy
+"ClassTips_6_Count"			"2"
+"ClassTips_6_1"				"Выкашивайте врагов из своего Минигана!"
+"ClassTips_6_2"				"Раскручивайте свой Миниган за укрытием, чтобы быть готовым к встрече с врагами!"
+
+// Pyro
+"ClassTips_7_Count"			"2"
+"ClassTips_7_1"				"Используйте свой Огнемёт, чтобы наносить врагам урон огнём!"
+"ClassTips_7_2"				"Используйте сжатый воздух, чтобы оттолкнуть врага или снаряды, а также чтобы потушить союзников!"
+
+// Spy
+"ClassTips_8_Count"			"4"
+"ClassTips_8_1"				"Замаскируйтесь под врага, чтобы пробраться на вражескую базу!"
+"ClassTips_8_2"				"Уходите в невидимость, чтобы вас не заметили!"
+"ClassTips_8_3"				"Наносите удар в спину своим Ножом, чтобы убить мгновенно!"
+"ClassTips_8_4"				"Ставьте Жучки на вражеские постройки, чтобы разрушить их!"
+
+// Engineer
+"ClassTips_9_Count"			"4"
+"ClassTips_9_1"				"Стройте Турели, чтобы защитить свою базу! Улучшайте их вплоть до 3 уровня!"
+"ClassTips_9_2"				"Ваши Раздатчики генерирует бесплатное здоровье и боеприпасы!"
+"ClassTips_9_3"				"Стройте Телепорты, чтобы помочь союзникам попасть на передовую быстрее!"
+"ClassTips_9_4"				"Собирайте металл из лежащих боеприпасов, чтобы что-то построить!"
+
 // Civilian
 "TF_Civilian" 				"ГРАЖДАНСКИЙ"
 "TF_Class_Name_Civilian" 	"Гражданский"
 
 "ClassTips_10_Count"	"3"
 "ClassTips_10_1"		"Усильте товарища по команде, чтобы дать ему преимущество в бою!"
-"ClassTips_10_1_Icon"	"chalf_circle"
 "ClassTips_10_2"		"Держитесь рядом с союзниками, чтобы обеспечить им сопротивление урону и регенерацию!"
-"ClassTips_10_2_Icon"	"chalf_circle"
 "ClassTips_10_3"		"Будьте беспомощны в бою!"
-"ClassTips_10_3_Icon"	"chalf_circle"
+
+// Random
+"ClassTips_12_Count"		"1"
+"ClassTips_12_1"			"Позвольте игре сделать выбор за вас."
 
 // ----------------------------------------------------------------
 // Target ID
@@ -183,12 +257,14 @@
 "DeathMsg_Suicide_Freeze"		"замерзает намертво"
 "DeathMsg_Suicide_Fizzle"		"получает смертельный заряд тока"
 "DeathMsg_Suicide_Disappear"	"исчезает"
+"DeathMsg_Suicide_Toss"			"перекрутило"
 
 // ----------------------------------------------------------------
 // Voice Menu
 // ----------------------------------------------------------------
 
 "Voice_Menu_ChargeReady"				"(МЕДИК) состояние убер-заряда"
+"Voice_Menu_ChargeDeployedSubtitle"     "Убер-заряд использован! Пошли! Пошли! Пошли!"
 "Voice_Menu_ChargeReadySubtitle"		"Убер-заряд готов! (100%)"
 "Voice_Menu_ChargeAlmostReadySubtitle"	"Убер-заряд почти готов (%s1%)"
 "Voice_Menu_ChargeNotReadySubtitle"		"Убер-заряд не готов! (%s1%)"
@@ -269,7 +345,7 @@
 "Tip_4_9"		"Кидайте связку динамита подрывника на оживлённые контрольные точки, чтобы убрать врагов."
 "Tip_4_10"		"Связка динамита подрывника может быть обезврежена вражескими инженерами. Продумывайте свои действия при швырянии её в гнёзда турелей."
 "Tip_4_11"		"Штурмботинки подрывника значительно снижают урон от прыжков на взрывчатке. Используйте их, когда позиционирование и мобильность особенно важны."
-"Tip_4_12"		"Миноукладчик подрывника стреляет бесконтактными минами, которые автоматически детонируют при приближении врага. Используйте их для автоматизированной обороны!"
+"Tip_4_12"		"Миноукладчик подрывника стреляет лазерными минами, которые автоматически детонируют, если враг пересекает их лазер. Используйте их для автоматизированной обороны!"
 // Double Down
 "Tip_4_13"		"ЭМИ-гранаты, выпущенные из Циклопа подрывника, сдетонируют только по вашей воле. Подбирайте идеальный момент для прыжков или установки смертельных ловушек!"
 "Tip_4_14"		"Гранаты, выпущенные из Циклопа подрывника детонируют бомбы-липучки, размещённые им же. Устраивайте агрессивные комбо-убийства!"
@@ -630,7 +706,7 @@
 "TF_Weapon_HealGrenadeLauncher"		"Лечебный гранатомёт"
 "TF_Weapon_LunchBox"				"Лакомство"
 "TF_Weapon_PDA"						"КПК"
-"TF_Weapon_ProximityMineLauncher"	"Установщик бесконтактных мин"
+"TF_Weapon_TripmineLauncher"	    "Установщик лазерных мин"
 "TF_Weapon_Scythe"					"Коса"
 "TF_Weapon_Syringe"					"Шприц"
 "TF_Weapon_Taser"					"Электрошокер"
@@ -673,6 +749,8 @@
 "Attrib_CritVsBurning"				"Наносит криты по горящим целям"
 "Attrib_RocketJumpDmgReduction"		"%s1% урона от взрывов по себе"
 "Attrib_Scattergun_HasKnockback"	"Отбрасывает цель и стреляющего"
+"Attrib_CloakConsumeRate_Increased"	"-%s1% длительность невидимости"
+"Attrib_CloakConsumeRate_Decreased"	"+%s1% длительность невидимости"
 
 
 "Attrib_RocketGravity"								"Ракеты летят по дуге"
@@ -683,7 +761,7 @@
 "Attrib_Mod_Horizontal_Spread"						"У пуль широкий, горизонтальный разброс"
 "Attrib_ApplySelfKnockback"							"Отбрасывает носителя при выстреле"
 "Attrib_WeaponEnemyKnockback_Bonus"					"Отталкивание врагов уроном: +%s1%"
-"Attrib_LifestealCrit"								"При попадании, забирает здоровье цели, когда заряд полон"
+"Attrib_LifestealCrit"								"Заряженные атаки наносят урон множеству целей и дают регенерацию"
 "Attrib_FlatHealOnAfterburn_Active"					"Восстанавливает +%s1 здоровья от догорающих противников, если это оружие в руках"
 "Attrib_RememberTargetsRemainingAfterburn"			"Отслеживает оставшееся догорание у мёртвых целей"
 "Attrib_OnDeathRemoveTargetsAfterburn"				"Горящие цели тушатся после смерти носителя"
@@ -700,11 +778,11 @@
 "Attrib_SelfKnockbackAffectedByDamageBoostModifier"	"Сила отбрасывания носителя зависит от бонуса к урону"
 "Attrib_ApplySelfKnockbackSwing"					"Отбрасывает носителя при замахе"
 "Attrib_AirblastSelfKnockback"						"Выстрел сжатым воздухом отбрасывает носителя"
-"Attrib_ProximityMine"								"Бесконтактные мины автоматически взрываются при приближении противников"
-"Attrib_AltFire_FizzleMines"						"Доп. атака: убрать бесконтактные мины"
+"Attrib_ProximityMine"								"Лазерные мины взрываются при пересечении лазера"
+"Attrib_AltFire_FizzleMines"						"Доп. атака: убрать лазерные мины"
 "Attrib_NoStickyChargeTime"							"Убирает заряд перед выстрелом бомб-липучек"
 "Attrib_BlastSplashDamage_Decreased"				"Урон, получаемый от взрывных волн: %s1%"
-"Attrib_BurningTargetsChargeCrit"					"Горящие цели заполняют криты, если это оружие в руках"
+"Attrib_BurningTargetsChargeCrit"					"Урон от огня заполняет шкалу"
 "Attrib_LimitedRange"								"У оружия ограниченная дальность действия"
 "Attrib_GainStoredCritsOnKill"						"Накапливает %s1 крит при убийстве"
 "Attrib_HealOnKillCrit"								"+%s1 очков здоровья при убийстве критом"
@@ -788,6 +866,22 @@
 "Attrib_JumpPadNoUpgrade"							"Катапульты не могут быть улучшены"
 "Attrib_AltFire_HasteBoost"							"Доп. атака: дать эффект ускорения выбранному союзнику"
 "Attrib_AltFire_UberBubble"							"Доп. атака: запускает устройство, дающее неуязвимость в ограниченной области"
+"Attrib_StickyIsLandmine"							"Стреляет минами"
+"Attrib_AutoJumping"								"Носитель может автоматически прыгать, зажимая кнопку прыжка"
+"Attrib_SpreadScalesSpeed"							"До %s1% выше точность в зависимости от текущей скорости"
+"Attrib_DuckJumping"								"Носитель может прыгать в присяде"
+"Attrib_NoZoom"										"Не может прицеливаться"
+"Attrib_PostFireDelayScoped"						"На %s1% медленее скорость стрельбы в прицеле"
+"Attrib_NoDmgFalloff"								"Без уменьшения урона с расстоянием"
+"Attrib_ReloadTimeDecreasedWhileRJ"					"На %s1% быстрее перезарядка после прыжка с ракетой"
+"Attrib_DmgCritFalloff"								"Критический урон зависит от расстояния"
+"Attrib_BurnTimeSelf"								"%s1% к длительности догорания у всех оружий"
+"Attrib_BurnDmgSelf"								"%s1% к урону от догорания у всех оружий"
+"Attrib_HuntingRevolver_Explain_1"					"Может мгновенно убить в голову без прицеливания"
+"Attrib_HuntingRevolver_Explain_2"					"Мини-криты в голову без прицела"
+"Attrib_Minelayer_Explain_1"						"Лазерные мины могут вступать в цепную реакцию"
+"Attrib_Minelayer_Explain_2"						"Лазерные мины имеют увеличенный радиус и урон"
+"Attrib_Minelayer_Explain_3"						"Максимум 4 активные лазерные мины"
 
 // ----------------------------------------------------------------
 // Map strings
@@ -988,6 +1082,21 @@
 
 Во время внезапной смерти вражеский VIP может быть убит для победы в раунде!"
 
+// VIPR Drizzle Event
+"vipr_drizzle_event_description"    "Цель:
+Сопровождайте вашего VIP по контрольным точкам до зоны эвакуации, чтобы победить. Убейте вражеского VIP, чтобы сбросить все захваченные им контрольные точки.
+
+Остерегайтесь ПРИЗРАЧНЫХ ГРАЖДАНСКИХ!
+
+Примечания:
+ПРИЗРАЧНЫЕ ГРАЖДАНСКИЕ пугают врагов перед ними!
+
+Если ваш VIP умрёт, вы потеряете все захваченные контрольные точки.
+
+Команды могут удержать прогресс захвата контрольной точки если VIP нет поблизости.
+
+Во время внезапной смерти вражеский VIP может быть убит для победы в раунде!"
+
 "vipr_setup_goal"		"Сопроводите вашего VIP до контрольных точек. Помешайте вражескому VIP сделать то же самое!"
 "vipr_setup_goal_4team"	"Сопроводите вашего VIP до контрольных точек. Помешайте вражеским командам сделать то же самое!"
 
@@ -1070,8 +1179,15 @@
 // Scoreboard
 // ----------------------------------------------------------------
 
+"TF_ScoreBoard_NextLevel"			"Следующий уровень: %s1"
+
 "TF_ScoreBoard_Player"				"Игроков: %s1"
 "TF_ScoreBoard_Players"				"Игроков: %s1"
+
+"TF_ScoreBoard_Player_And_Bot"		"%s1 Игрок (%s2 Бот)"
+"TF_ScoreBoard_Players_And_Bot"		"%s1 Игроков (%s2 Бот)"
+"TF_ScoreBoard_Player_And_Bots"		"%s1 Игрок (%s2 Ботов)"
+"TF_ScoreBoard_Players_And_Bots"	"%s1 Игроков (%s2 Ботов)"
 
 "ScoreBoard_Spectator"				"Наблюдатели (%s1): %s2"
 "ScoreBoard_Spectators"				"Наблюдатели (%s1): %s2"
@@ -1156,12 +1272,15 @@
 "TF_Menu_Options"			"Настройки"
 "TF_Menu_Addons"			"Аддоны (скоро!)"
 
-"TF_Menu_Quit"				"Выйти"
+"TF_Menu_QuitGame"			"Выйти из игры"
 "TF_Menu_Disconnect"		"Отключиться"
 
 "TF_Menu_Blog"				"Вебсайт"
 "TF_Menu_ReportBug"			"Сообщить об ошибке"
 "TF_Menu_Donate"			"Пожертвовать"
+
+"TF_Menu_ShowFriends"		"Показать друзей"
+"TF_Menu_HideFriends"		"Скрыть друзей"
 
 "TF_Friends_Title"					"Друзья (%friend_count%)"
 "TF_Friends_Status_InTF2C"			"Играет в TF2C"
@@ -1173,8 +1292,15 @@
 "TF_Friends_Status_Online"			"В сети"
 "TF_Friends_Status_Away"			"Нет на месте"
 "TF_Friends_Status_Offline"			"Не в сети"
+"TF_Friends_InviteServer"			"Пригласить в игру"
 
-"ChallengeDetails"		"%s2, %s1"
+"TF_RichPresence_State_InServer"				"%mapname% (%maptype%)"
+"TF_RichPresence_State_InServer_MapNameOnly"	"%mapname%"
+"TF_RichPresence_State_JoiningServer"			"Заходит на сервер"
+
+"ChallengeDetails"      "%s2, %s1"
+
+"TF_NextChallenge"      "Следующее испытание"
 
 
 // ----------------------------------------------------------------
@@ -1213,6 +1339,10 @@
 "TF_ConfirmDefaultInventory_Title"		"Снаряжение по-умолчанию"
 "TF_ConfirmDefaultInventory_Message"	"Вы уверены, что хотите сбросить предметы этого класса?"
 "TF_ConfirmDefaultInventory_OK"			"Да"
+
+// Quickswitch Loadout
+"TF_Loadout_Respawning"				"Возрождение как %s1"
+"TF_Loadout_Changing_Class"			"Смена класса на %s1" 
 
 // ----------------------------------------------------------------
 // Options
@@ -1289,6 +1419,7 @@
 "TF2c_OptionCategory_Replay"			"ПОВТОР"
 "TF2c_OptionCategory_DemoSupport"		"ЗАПИСИ"
 "TF2c_OptionCategory_Communication"		"КОММУНИКАЦИЯ"
+"TF2c_OptionCategory_Discord"			"DISCORD"
 
 "TF2c_OptionCategory_CustomizationMultiplayer"			"Персонализация"
 "TF2c_OptionCategory_Network"							"СЕТЬ"
@@ -1314,6 +1445,8 @@
 
 "GameUI_Disconnect_TooManyCommands"		"Вы были отключены от сервера: вы отправили слишком много команд."
 
+"GameUI_DontShowThisAgain"               "Не показывать это снова"
+
 // Combat
 "TF2C_Option_DamageFeedback"				"Включить отклик урона"
 "TF2C_Tooltip_DamageFeedback"				"Отклик урона проигрывает контекстные звуки, когда вы наносите или получаете различные типы урона"
@@ -1325,6 +1458,12 @@
 "TF2C_Tooltip_DamageFeedbackIncoming"		"Отклик получаемого урона проигрывает звук, когда вы получаете урон"
 "TF2C_Option_DamageFeedbackIncomingVolume"	"Громкость отклика получаемого урона"
 "TF2C_Tooltip_DamageFeedbackIncomingVolume"	"Громкость контекстных звуков во время получения урона"
+"TF2C_Option_LowHealthSound"				"Включить оповещение о низком здоровье"
+"TF2C_Tooltip_LowHealthSound"				"Если включено, воспроизводит звук, когда здоровье опускается ниже установленного значения"
+"TF2C_Option_LowHealthSoundThreshold"		"Процент здоровья для оповещения"
+"TF2C_Tooltip_LowHealthSoundThreshold"		"Процент здоровья, после которого звук оповещения проиграется"
+"TF2C_Option_CalloutBubbles"				"Включить иконки голосовых команд"
+"TF2C_Tooltip_CalloutBubbles"				"Если включено, то над игроками, использующими голосовые команды, будут отображаться дополнительные иконки, как при вызове медика"
 
 "TF_CenterFirePreference"         	"Запускать снаряды из центра"
 "TF_CenterFirePreference_Tip"    	"Если включено, Y-координата позиции появления снарядов устанавливается в 0 для игрока; для применения, игрок должен быть отключен от сервера или быть в наблюдателях"
@@ -1335,9 +1474,6 @@
 "TF_CombatTextDropShadow"           "Отбрасывать тень от текста урона"
 "TF_CombatTextDropShadow_Tip"       "Если включено, то текст урона будет отбрасывать тень"
 
-"TF2C_CalloutBubbles"				"Включить иконки голосовых команд"
-"TF2C_CalloutBubbles_Tip"			"Если включено, то над игроками, использующими голосовые команды, будут отображаться дополнительные иконки, как при вызове медика"
-
 // ClassSpecific
 "TF_CyclopsDoubleTap"             	"ПОДРЫВНИК: включить двойной клик для гранатомёта Циклоп"
 "TF_CyclopsDoubleTap_Tip"        	"Если включено, то гранаты Циклопа будут взрываться по второму нажатию атаки, а не по отпусканию кнопки"
@@ -1347,6 +1483,8 @@
 "TF_SniperBell_Tip"					"Если включено, будет проигрывать звук, когда снайперская винтовка полностью заряжена"
 "TF_ZoomSensitivityRatio"			"СНАЙПЕР: чувствительность в прицеле"
 "TF_ZoomSensitivityRatio_Tip"		"Устанавливает чувствительность мыши в прицеле"
+"TF_ZoomHoldSniper"					"СНАЙПЕР: зажать для прицеливания"
+"TF_ZoomHoldSniper_Tip"				"Если включено, Снайперская винтовка будет в прицеле только пока кнопка прицеливания зажата"
 "TF_SpywalkInverted"				"ШПИОН: использовать шпионскую походку по-умолчанию"
 "TF_SpywalkInverted_Tip"			"Если включено, будет использовать шпионскую походку по-умолчанию, когда как клавиша шпионской походки будет включать скорость передвижения, заданную маскировкой. Шпионская походка - режим ходьбы, в котором маскировка не уменьшает скорость шпиона"
 "TF_ViewModelCloakTint"				"ШПИОН: окрашивание модели оружия в невидимости"
@@ -1370,6 +1508,8 @@
 "TF_OverlayToastInsetVert"        "Вертикальный отступ уведомлений Steam"
 "TF_TargetID_Floating_Health"	  "Прицел на игроке — включить индикатор здоровья"
 "TF_TargetID_Floating_Health_Tip" "Если включено, отображает индикатор здоровья над персонажем"
+"TF_TargetID_Floating_Health_Offset" 		"Смещение индикатора здоровья"
+"TF_TargetID_Floating_Health_Offset_Tip" 	"Смещение индикатора здоровья от верха цели"
 "TF_TargetID_Alpha"				  "Прицел на игроке — прозрачность фона имени игрока"
 "TF_TargetID_Alpha_Tip"			  "Устанавливает уровень прозрачности заднего фона имени игрока"
 "TF_TargetID_Show_Avatars"		  "Прицел на игроке — отображать аватары"
@@ -1390,8 +1530,13 @@
 // ViewModel
 "TF_ViewModelFOV"				"Угол обзора оружия в руках"
 "TF_FlipViewModels"				"Отзеркалить оружие в руках"
+"TF_FlipViewModels_Tip"			"Если включёно, отзеркаливает ваше оружие в руках. Применяется только если игрок не на сервере или в наблюдателях"
 "TF_InvisibleArms"				"Использовать модели оружия без рук"
 "TF_ViewModelOpacity"			"Прозрачность оружия в руках"
+"TF2C_Option_ViewmodelOffset"	"Включить смещение оружия в руках"
+"TF2C_Option_ViewmodelOffsetX"	"Смещения оружия X"
+"TF2C_Option_ViewmodelOffsetY"	"Смещения оружия Y"
+"TF2C_Option_ViewmodelOffsetZ"	"Смещения оружия Z"
 
 // Misc
 "TF_ClassAutoKill"					"Принудительное возрождение после выбора другого класса"
@@ -1406,11 +1551,18 @@
 "TF2c_Option_Proximity_Voice_Local"	"Включить объёмный голосовой чат."
 
 // Multiplayer
-"TF_MessageAlert"				  "Включить звук сообщения в чате"
-"TF_MessageAlert_Tip"			  "Если включено, каждое сообщение в текстовом чате будет сопровождаться звуковым сигналом"
-"TF_MessageVolume"				  "Громкость звука сообщения в чате"
+"GameUI_CrosshairAlpha"				"Альфа"
+"TF_MessageAlert"				    "Включить звук сообщения в чате"
+"TF_MessageAlert_Tip"			    "Если включено, каждое сообщение в текстовом чате будет сопровождаться звуковым сигналом"
+"TF_MessageVolume"				    "Громкость звука сообщения в чате"
 "TF_ChatCloseOnSend"				"Закрыть окно чата при отправке сообщения"
 "TF_ChatCloseOnSend_Tip"			"Если включено, окно чата будет закрываться при отправке сообщения"
+"TF2C_Option_Discord_ServerInfo"	"Показать информацию о сервере"
+"TF2C_Option_Discord_ServerInfo_Tip" "Если включено, показывает текущий сервер в активности Discord"
+"TF2C_Option_Discord_MapInfo"		"Показать информацию о карте"
+"TF2C_Option_Discord_MapInfo_Tip"	"Если включено, показывают текущую карту в активности Discord"
+"TF2C_Option_Discord_ClassInfo"		"Показать информацию о классе"
+"TF2C_Option_Discord_ClassInfo_Tip"	"Если включено, показывает текущий класс в активности Discord"
 "TF_DownloadFilter_Title"			"Разрешения загрузки пользовательских файлов с серверов"
 "GameUI_DownloadFilter_All"			"Разрешить все польз. файлы"
 "GameUI_DownloadFilter_NoSounds"	"Без польз. звуков"
@@ -1424,6 +1576,8 @@
 "TF2c_Option_ClassicShading_Tip"	"Если включено, затенение игроков будет выполняться по модели Ламберта"
 "TF2c_Option_BloomScale"	"Сила эффекта свечения"
 "TF2c_Option_FramerateLimit"		"Ограничение частоты кадров в секунду"
+"TF2c_Option_Brightness"			"Уровень яркости"
+"TF2c_Option_Brightness_Tip"		"[ТОЛЬКО ПОЛНЫЙ ЭКРАН] Регулирует уровень гаммы монитора"
 
 // ----------------------------------------------------------------
 // Stats
@@ -1577,5 +1731,22 @@
 "ServerBrowser_OfficialOrVerified" "Официальный или проверенный"
 "ServerBrowser_CustomRules"	"Пользовательские правила"
 "ServerBrowser_CustomWeapons" "Пользовательское оружие"
+
+// ----------------------------------------------------------------
+// MOTD titles
+// ----------------------------------------------------------------
+
+"TF_Welcome_birthday"			"С возвращением и с Днём Рождения TF2!"
+"TF_Welcome_qwtf_birthday"		"С возвращением и с Днём Рождения QWTF!"
+
+// ----------------------------------------------------------------
+// Lore overrides
+// ----------------------------------------------------------------
+"TF_HALLOWEEN_BOSS_DEATHCAM_NAME"	"Пеший всадник без головы"
+"TF_HALLOWEEN_BOSS_WARN_AGGRO"		"Вы пробудили Пешего всадника без головы!"
+"TF_Halloween_Boss_Appeared"		"Пеший всадник без головы появился!\n"
+"TF_Halloween_Boss_Killed"			"Пеший всадник без головы повержен!\n"
+"TF_Halloween_Boss_Killers"			"%s1 побеждает Пешего всадника без головы!\n"
+
 }
 }
