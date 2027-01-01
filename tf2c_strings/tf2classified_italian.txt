@@ -141,7 +141,7 @@
 "TF_playerid_object_flooded"			"Allagato"
 
 "TF_playerid_carrying"					"Trasportando: %s1"
-"TF_playerid_carrying_lvl"				"Trasportando: %s1 (Level %s2)"
+"TF_playerid_carrying_lvl"				"Trasportando: %s1 (Livello %s2)"
 
 "TF_friendly"							"Alleato"
 "TF_enemy"								"Nemico"
