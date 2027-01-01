@@ -138,10 +138,10 @@
 "TF_playerid_object_recharging"			"  -  Ricaricando: %s1%"
 
 "TF_playerid_object_status_effect"		"(%s1) "
-"TF_playerid_object_flooded"			"Flooded"
+"TF_playerid_object_flooded"			"Allagato"
 
 "TF_playerid_carrying"					"Trasportando: %s1"
-"TF_playerid_carrying_lvl"				"Trasportando: %s1 (Level %s2)"
+"TF_playerid_carrying_lvl"				"Trasportando: %s1 (Livello %s2)"
 
 "TF_friendly"							"Alleato"
 "TF_enemy"								"Nemico"
@@ -198,7 +198,7 @@
 "Tip_1_Count"	"10"
 // Generic
 "Tip_1_1"		"Come Scout, puoi effettuare un doppio salto a mezz'aria per cambiare rapidamente direzione."
-"Tip_1_2"		"Come Scout, catturi i Punti di Controllo il doppio più velocemente delle altre classi."
+"Tip_1_2"		"Come Scout, catturi i Punti di Controllo due volte più velocemente delle altre classi."
 "Tip_1_3"		"Come Scout, sei il più veloce di tutti. Attira l'attenzione del nemico e poi dattela a gambe!"
 // Stock
 "Tip_1_4"		"Come Scout, il tuo Fucile a Canne Mozze è letale a distanza ravvicinata. Avvicinati al nemico per infliggere danni molto più significativi."
@@ -220,24 +220,24 @@
 "Tip_2_3"		"Come Cecchino, più tempo mirerai con il tuo Fucile di Precisione più danni infliggerai."
 "Tip_2_4"		"Come Cecchino, un colpo alla testa caricato a pieno del Fucile di Precisione può uccidere istantaneamente la maggior parte delle classi."
 "Tip_2_5"		"Come Cecchino, la tua Mitraglietta è essenziale per prenderti cura dei nemici che si avvicinano troppo per i tuoi gusti."
-"Tip_2_6"		"Come Cecchino, il Kukri è il tuo ultimo mezzo di difesa, è può essere utile per sopravvivere alle imboscate inaspettate."
+"Tip_2_6"		"Come Cecchino, il Kukri è il tuo ultimo mezzo di difesa, e può essere utile per sopravvivere alle imboscate inaspettate."
 // Death & Taxes
 "Tip_2_7"		"Come Cecchino, l'Arco del Cacciatore può essere usato per un approccio ravvicinato molto più offensivo, sacrificando però la precisione."
 "Tip_2_8"		"Come Cecchino, l'Arco del Cacciatore diventerà sempre meno preciso se viene tenuto tirato per più di 5 secondi. Puoi ripristinarlo premendo %attack2%."
 "Tip_2_9"		"Come Cecchino, il tuo Fucile da Caccia è un'ottima opzione per la media distanza. Usalo per colpire gravemente i nemici mentre ti muovi in mezzo al campo di battaglia."
-"Tip_2_10"		"Come Cecchino, ti muoverai molto più rapidamente mentre sei concentrato con il Fucile da Caccia rispetto alle che con le tue altre armi primarie."
+"Tip_2_10"		"Come Cecchino, ti muoverai molto più rapidamente mentre sei concentrato con il Fucile da Caccia rispetto alle tue altre armi primarie."
 "Tip_2_11"		"Come Cecchino, l'Ammazzapesci infligge contraccolpo ai nemici e li fa sanguinare. Utilizzala per scansare chi si avvicina troppo."
 
 // Soldier
 "Tip_3_Count"	"12"
 // Generic
-"Tip_3_1"		"Premi %voicemenu 0 0% per chiamare un Medico se sei ferito. I Medici vicini verrano avvisati della tua richiesta."
+"Tip_3_1"		"Premi %voicemenu 0 0% per chiamare un Medico se sei ferito. I Medici vicini verranno avvisati della tua richiesta."
 "Tip_3_2"		"Come Soldato, puoi fare un salto-razzo e raggiungere altezze elevate sparando un razzo ai tuoi piedi mentre salti."
 "Tip_3_3"		"Come Soldato, accovacciati mentre stai per fare un salto-razzo per arrivare il più in alto possibile."
 "Tip_3_4"		"Come Soldato, mira i tuoi razzi ai piedi dei nemici per non fargli evitare il raggio d'esplosione."
 "Tip_3_5"		"Come Soldato, i tuoi razzi infliggono un forte contraccolpo. Lancia i tuoi nemici in giro oppure falli volare!"
 // Stock
-"Tip_3_6"		"Come Soldato, assicurati di tenere il tuo Lanciarazzi caricato. Premi %reload% per ricaricalo quando vuoi."
+"Tip_3_6"		"Come Soldato, assicurati di tenere il tuo Lanciarazzi caricato. Premi %reload% per ricaricarlo quando vuoi."
 "Tip_3_7"		"Come Soldato, usa il tuo Fucile a Pompa per conservare razzi ed evitare di ricaricare nel mezzo del combattimento."
 "Tip_3_8"		"Come Soldato, usa la tua Pala per infliggere danni da mischia consistenti senza preoccuparti del danno ad area delle tue esplosioni."
 // Death & Taxes
@@ -256,7 +256,7 @@
 // Stock
 "Tip_4_4"		"Come Demolitore, usa il tuo Lanciagranate per il combattimento diretto. Le granate che colpiscono bersagli a mezz'aria esplodono all'impatto."
 "Tip_4_5"		"Come Demolitore, più tempo tieni premuto %attack% con il Mortaio a Bombe Adesive, più lontano verrano lanciate le bombe."
-"Tip_4_6"		"Come Demolitore, posizione le Bombe Adesive in luoghi difficili da scovare, come ad esempio muri e soffitti."
+"Tip_4_6"		"Come Demolitore, posiziona le Bombe Adesive in luoghi difficili da scovare, come ad esempio muri e soffitti."
 "Tip_4_7"		"Come Demolitore, la tua Bottiglia può essere usata nel combattimento ravvicinato dopo essere atterrato in territorio nemico con un salto esplosivo."
 "Tip_4_8"		"Come Demolitore, la tua Bottiglia infliggerà lo stesso danno indipendentemente che sia rotta o meno."
 // Death & Taxes
@@ -281,7 +281,7 @@
 // Stock
 "Tip_5_7"		"Come Medico, ricorda che le siringhe viaggiano in un arco e impiegano tempo per arrivare all'obiettivo. Calcola la traiettoria del nemico per assicurarti di colpirlo."
 "Tip_5_8"		"Come Medico, usa la tua Pistola Medica per curare i compagni feriti, e sovracurarli temporaneamente fino al 150%% della loro salute normale."
-"Tip_5_9"		"Come Medico, l'ÜberCarica della tua Pistola Medica rende te ed il tuo paziente invulnerabile per un breve periodo"
+"Tip_5_9"		"Come Medico, l'ÜberCarica della tua Pistola Medica rende te ed il tuo paziente invulnerabile per un breve periodo."
 "Tip_5_10"		"Come Medico, il tuo Segaossa può essere usato nelle situazioni di difesa dove ti trovi lontano dai tuoi compagni."
 // Death & Taxes
 "Tip_5_11"		"Come Medico, il Kritzkrieg garantisce colpi critici al tuo paziente per un breve periodo. Usalo sulle classi potenti, ed in aree con molti nemici."
@@ -303,7 +303,7 @@
 "Tip_6_6"		"Come Grosso, tieni premuto %attack2% per preparare la tua Mitragliatrice o Cannone Anti-Aereo, in modo da essere pronto per i nemici in arrivo!"
 // Stock
 "Tip_6_7"		"Come Grosso, la tua Mitragliatrice Pesante consuma moltissime munizioni. Raccogli pacchetti di munizioni ed armi cadute per riempire la tua riserva."
-"Tip_6_8"		"Come Grosso, non perdi slancio quando inizi a prepare la tua Mitragliatrice a mezz'aria. Sorprendi i tuoi nemici saltando attorno agli angoli!"
+"Tip_6_8"		"Come Grosso, non perdi slancio quando inizi a preparare la tua Mitragliatrice a mezz'aria. Sorprendi i tuoi nemici saltando attorno agli angoli!"
 "Tip_6_9"		"Come Grosso, il tuo Fucile a Pompa può infliggere molti danni in un solo colpo, e ti permette di muoverti molto più velocemente quando attacchi rispetto alla Mitragliatrice."
 "Tip_6_10"		"Come Grosso, la tua alta salute ti permette di vincere la maggior parte dei combattimenti da mischia. Non avere paura di usare le mani!"
 // Death & Taxes
@@ -334,7 +334,7 @@
 "Tip_7_11"		"Come Piro, la tua Pistola Lanciarazzi ha una piccolissima finestra di tempo dove può infliggere danno critico ai Piro nemici in fiamme."
 // Fight or Flight
 "Tip_7_12"		"Come Piro, la Canna Gemella può essere usata per chiudere la distanza tra te e la tua preda. Slanciati in alto o in avanti verso i tuoi nemici!"
-"Tip_7_13"		"Come Piro, la Canna Gemella non è cosi affidabile come il Fucile a Pompa in termini di danno. Sei stai perdendo un combattimento, utilizzala per slanciarti via e ritirarti!"
+"Tip_7_13"		"Come Piro, la Canna Gemella non è cosi affidabile come il Fucile a Pompa in termini di danno. Se stai perdendo un combattimento, utilizzala per slanciarti via e ritirarti!"
 "Tip_7_14"		"Come Piro, la Mietitrice può accumulare un colpo critico garantito, permettendoti di curarti danneggiando i tuoi nemici."
 "Tip_7_15"		"Come Piro, se muori con la Mietitrice equipaggiata, tutti i nemici a cui hai dato fuoco verranno estinti dalle fiamme."
 
@@ -352,7 +352,7 @@
 "Tip_8_8"		"Come Spia, la tua Rivoltella è ottima come piano B se la tua operazione furtiva non va a buon fine."
 "Tip_8_9"		"Come Spia, piazza il tuo Sabotatore sulle costruzioni nemiche per disattivarle e distruggerle. Non perderai il tuo travestimento mentre posizioni i Sabotatori."
 "Tip_8_10"		"Come Spia, il tuo Sabotatore disattiva le Torrette prima di distruggerle. Sabota la Torretta prima di attaccare l'Ingegnere."
-"Tip_8_11"		"Come Spia, usa il tuo Coltello per pugnalare i nemici alle spalle ed uccidenderli in un colpo solo."
+"Tip_8_11"		"Come Spia, usa il tuo Coltello per pugnalare i nemici alle spalle ed ucciderli in un colpo solo."
 // Death & Taxes
 "Tip_8_12"		"Come Spia, la tua Pistola Tranquillante rallenta il movimento e la velocità di fuoco della tua preda. Utile per creare il contesto perfetto per darsela a gambe."
 "Tip_8_13"		"Come Spia, i dardi della tua Pistola Tranquillante faranno si che il nemico riceva danno critico garantito dalle armi da mischia. Lascia che sia la tua squadra a dargli il ben servito, oppure pensaci tu."
@@ -366,8 +366,8 @@
 "Tip_9_1"		"Come Ingegnere, hai bisogno di metallo per costruire, riparare e migliorare le tue costruzioni. Raccogli le armi dai giocatori morti per ottenere più metallo."
 "Tip_9_2"		"Come Ingegnere, puoi fare altro oltre tenere d'occhio le tue costruzioni. Usa il Fucile a Pompa e la Pistola per contribuire ai combattimenti e proteggere le tue costruzioni."
 "Tip_9_3"		"Come Ingegnere, tieni d'occhio i Sabotatori piazzati sulle tue costruzioni dalle Spie nemiche. Usa la Chiave Inglese per rimuovere i Sabotatori."
-"Tip_9_4"		"Come Ingegnere, ricorda di migliorare le tue costruzioni. Le costruzioni migliorate possono portare grandi vantaggi a te a alla tua squadra!"
-"Tip_9_5"		"Come Ingegnere, se premi %attack2% mentre trasporti una costruzione ruoterai la sua posizione. Orienta le Torrette o i Teletrasporti nel verso corretto per essere più efficente per la tua squadra!"
+"Tip_9_4"		"Come Ingegnere, ricorda di migliorare le tue costruzioni. Le costruzioni migliorate possono portare grandi vantaggi a te e alla tua squadra!"
+"Tip_9_5"		"Come Ingegnere, se premi %attack2% mentre trasporti una costruzione ruoterai la sua posizione. Orienta le Torrette o i Teletrasporti nel verso corretto per essere più efficiente per la tua squadra!"
 // Stock
 "Tip_9_6"		"Come Ingegnere, la tua Pistola ha moltissime munizioni in riserva. Usala per condurre i tuoi nemici verso te o le tue Torrette, o semplicemente per essere più offensivo."
 "Tip_9_7"		"Come Ingegnere, sei in grado di disinnescare i Pacchetti di Dinamite nemici colpendoli con la tua Chiave Inglese."
@@ -385,7 +385,7 @@
 "Tip_9_18"		"Come Ingegnere, la Pistola a Bobina causerà una piccola esplosione se viene sovraccaricata. Usala per raggiungere aree precedentemente inaccessibili."
 // Fight or Flight
 "Tip_9_19"		"Come Ingegnere, i tuoi Trampolini permettono a te ed alla tua squadra di raggiungere altezze mai viste. Posizionali per permettere alle classi meno mobili di raggiungere tetti e sporgenze!"
-"Tip_9_20"		"Come Ingegnere, i tuoi Trampolini permettono alla tua squadra di saltare e slanciarsi in avanti. Schierali in zone aperte per renderli facili mezzi di transporto."
+"Tip_9_20"		"Come Ingegnere, i tuoi Trampolini permettono alla tua squadra di saltare e slanciarsi in avanti. Schierali in zone aperte per renderli facili mezzi di trasporto."
 
 // Civilian
 "Tip_10_Count"	"11"
@@ -399,9 +399,9 @@
 // Stock
 "Tip_10_7"		"Come Civile, il tuo Ombrello non è così efficace come arma, e dovrebbe essere usato solo nei casi disperati. Lascia che siano i tuoi compagni a combattere per te."
 "Tip_10_8"		"Come Civile, il tuo Ombrello garantisce mini-critici a un compagno a tua scelta. Potenzia le classi capaci di infliggere grandi quantità di danno."
-"Tip_10_9"		"Come Civile, i mini-critici garantiti dal tuo Ombrello potenzieranno anche i Medici, aumentando il loro tasso di cura e il guadagno dell'ÜberCarica"
+"Tip_10_9"		"Come Civile, i mini-critici garantiti dal tuo Ombrello potenzieranno anche i Medici, aumentando il loro tasso di cura e il guadagno dell'ÜberCarica."
 // Double Down
-"Tip_10_10"		"Come Civile, il tuo Bastone dell'Imprenditore può essere usato per potenziare la rapidità dei tuoi compagni di squadra. Ciò gli permette di muoversi e sparare molto più velocemente."
+"Tip_10_10"		"Come Civile, il tuo Bastone dell'Imprenditore può essere usato per potenziare la rapidità dei tuoi compagni di squadra. Ciò permette loro di muoversi e sparare molto più velocemente."
 "Tip_10_11"		"Come Civile, il tuo Bastone dell'Imprenditore potenzierà anche il tasso di cura dei Medici e la velocità di costruzione degli Ingegneri."
 
 // Arena
@@ -413,7 +413,7 @@
 "Tip_arena_5"			"In Arena, sii creativo con il tuo portfolio! Complementa la composizione della tua squadra oppure distruggi quella del nemico."
 "Tip_arena_6"			"In Arena, puoi cambiare classe solo all'inizio della partita o prima che i cancelli vengano aperti."
 "Tip_arena_7"			"In Arena, rimani vicino alla tua squadra per aiutarla nei momenti di pericolo. Arrivare troppo tardi durante un combattimento può metterti in svantaggio."
-"Tip_arena_8"			"In Arena, fa si che il nemico non riesca a curarsi. I Medici e i Dispenser nemici sono degli obiettivi di priorità. Ruba anche i medikit se possibile!"
+"Tip_arena_8"			"In Arena, fa' sì che il nemico non riesca a curarsi. I Medici e i Dispenser nemici sono degli obiettivi di priorità. Ruba anche i medikit se possibile!"
 "Tip_arena_9"			"In Arena, ricevere il Primo Sangue garantisce un potenziamento di critici. Se lo ottieni, sfruttalo al meglio! Se invece lo ottiene un nemico, nasconditi e aspetta che si esaurisca."
 // ----------------------------------------------------------------
 // Stock weapon strings
@@ -430,7 +430,7 @@
 "TF_Weapon_FireAxe_Desc"	        "Insegna la preziosa lezione di non giocare col fuoco."
 // Kukri
 "TF_Weapon_Kukri"		            "Kukri"
-"TF_Weapon_Kukri_Desc"	            "Accoltellato da un cecchino. Questa si che fa ridere."
+"TF_Weapon_Kukri_Desc"	            "Accoltellato da un cecchino. Questa sì che fa ridere."
 // Knife
 "TF_Weapon_Knife"		            "Coltello"
 "TF_Weapon_Knife_Desc"	            "Per colui che ama vedere come finiscono le cose."
